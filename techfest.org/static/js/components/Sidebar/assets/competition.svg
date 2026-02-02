@@ -1,0 +1,51 @@
+var _path, _path2, _path3, _path4, _path5, _path6;
+const _excluded = ["title", "titleId"];
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+import * as React from "react";
+function SvgCompetition(_ref, svgRef) {
+  let {
+      title,
+      titleId
+    } = _ref,
+    props = _objectWithoutProperties(_ref, _excluded);
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    width: 24,
+    height: 24,
+    viewBox: "0 0 24 24",
+    fill: "none",
+    xmlns: "http://www.w3.org/2000/svg",
+    ref: svgRef,
+    "aria-labelledby": titleId
+  }, props), title ? /*#__PURE__*/React.createElement("title", {
+    id: titleId
+  }, title) : null, _path || (_path = /*#__PURE__*/React.createElement("path", {
+    d: "M18 1H6L6.75107 12.2661C6.89115 14.3673 8.63636 16 10.7422 16H13.2578C15.3636 16 17.1088 14.3673 17.2489 12.2661L18 1Z",
+    stroke: "white",
+    strokeWidth: 1.5
+  })), _path2 || (_path2 = /*#__PURE__*/React.createElement("path", {
+    d: "M11 20.5V16.5H13V20.5H16V22.5H8.5V20.5H11Z",
+    stroke: "white",
+    strokeWidth: 1.5
+  })), _path3 || (_path3 = /*#__PURE__*/React.createElement("path", {
+    d: "M21 2C19.4 2 18.3333 3.33333 18 4V12.5C18 11.9142 18.7722 9.26928 22.352 5.58306C23.2923 4.61488 23.6137 3.03383 22.4328 2.38028C22.0214 2.15256 21.5412 2 21 2Z",
+    stroke: "white",
+    strokeWidth: 1.5
+  })), _path4 || (_path4 = /*#__PURE__*/React.createElement("path", {
+    d: "M16 20.5H12H8V22.5H16V20.5Z",
+    stroke: "white",
+    strokeWidth: 1.5
+  })), _path5 || (_path5 = /*#__PURE__*/React.createElement("path", {
+    d: "M3 2C4.6 2 5.66667 3.33333 6 4V12.5C6 11.9142 5.22784 9.26928 1.64798 5.58306C0.707737 4.61488 0.386342 3.03383 1.56715 2.38028C1.97858 2.15256 2.45878 2 3 2Z",
+    stroke: "white",
+    strokeWidth: 1.5
+  })), _path6 || (_path6 = /*#__PURE__*/React.createElement("path", {
+    d: "M10 7.5C11.6 5.9 12.5 5 12.5 4V12",
+    stroke: "white",
+    strokeWidth: 1.5
+  })));
+}
+const ForwardRef = /*#__PURE__*/React.forwardRef(SvgCompetition);
+export default __webpack_public_path__ + "static/media/competition.1819cc9fec13c00e4be897ec19502905.svg";
+export { ForwardRef as ReactComponent };

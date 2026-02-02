@@ -1,0 +1,21 @@
+/* src/styles/fonts.css */
+
+@font-face {
+    font-family: "Share Tech Mono";
+    src: url("./../assets/fonts/ShareTechMono-Regular.ttf") format("truetype");
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Kensmark-03-Bold";
+    src: url("./../assets/fonts/Kensmark-03-Bold.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Blender Pro Book";
+    src: url("./../assets/fonts/blender-pro-book.ttf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}

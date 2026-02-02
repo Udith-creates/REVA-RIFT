@@ -1,0 +1,55 @@
+.seatsCounter {
+    position: fixed;
+    top: 23vh;
+    right: 8vw;
+    z-index: 20;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 12px 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 183, 255, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 14px rgba(0, 183, 255, 0.4);
+}
+
+.counterNumber {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* 💡 Responsive Styles */
+
+@media (max-width: 900px) {
+    .counterNumber {
+        font-size: 1.5rem;
+    }
+    .seatsCounter {
+        top: 15vh;
+        right: 15vw;
+    }
+}
+
+@media (max-width: 600px) {
+    .counterNumber {
+        font-size: 1.3rem;
+    }
+    .seatsCounter {
+        top: 25vh;
+        right: 4vw;
+        padding: 8px 14px;
+    }
+}
+
+@media (max-width: 450px) {
+    .counterNumber {
+        font-size: 1.1rem;
+    }
+    .seatsCounter {
+        top: 15vh;
+        right: 5vw;
+    }
+}

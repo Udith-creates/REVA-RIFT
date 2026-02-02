@@ -1,0 +1,64 @@
+var _g, _defs;
+const _excluded = ["title", "titleId"];
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+import * as React from "react";
+function SvgBlueCard(_ref, svgRef) {
+  let {
+      title,
+      titleId
+    } = _ref,
+    props = _objectWithoutProperties(_ref, _excluded);
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    width: 250,
+    height: 325,
+    viewBox: "0 0 250 325",
+    fill: "none",
+    xmlns: "http://www.w3.org/2000/svg",
+    ref: svgRef,
+    "aria-labelledby": titleId
+  }, props), title ? /*#__PURE__*/React.createElement("title", {
+    id: titleId
+  }, title) : null, _g || (_g = /*#__PURE__*/React.createElement("g", {
+    clipPath: "url(#clip0_5790_98)"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M13.584 182.469L13.5283 182.346L0.623047 153.954V29.3447L28.7764 0.623047H235.497L249.377 29.2324V113.536L235.415 129.778L235.264 129.953V298.637L198.825 323.974H73.4912V306.185L73.2979 306L59.6172 292.994L59.4365 292.822H27.666L13.584 279.114V182.469Z",
+    fill: "url(#paint0_linear_5790_98)",
+    stroke: "white",
+    strokeWidth: 1.24605
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: 8.06334,
+    y: 36.2904,
+    width: 14.4009,
+    height: 114.631,
+    rx: 2.30415,
+    fill: "black",
+    stroke: "#D9D9D9",
+    strokeWidth: 1.15207
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M17.8886 113.076L17.0887 113.501H13.1599V113.072L14.0746 112.586H16.9672L14.8543 111.469V110.558L16.9672 109.437H14.0746L13.1599 108.955V108.526H17.0887L17.8886 108.951L18 109.009V109.805L15.715 111.013L18 112.222V113.018L17.8886 113.076ZM14.0746 107.143V107.146L13.1599 106.663V103.788L14.0746 103.305H17.0887L18 103.788V106.663L17.0887 107.146L14.0746 107.143ZM17.0887 106.231V104.216H14.0746V106.231H17.0887ZM16.0356 101.925H15.1243H14.0746L13.2713 101.5L13.1599 101.439V98.0843H14.0746L15.1243 98.6412V98.5669L15.2357 98.5096L16.0356 98.0843H18V98.9956H16.0356V101.011H17.0887L18 101.493V101.925H16.0356ZM15.1243 101.011V99.5525L14.0746 98.9956V101.011H15.1243ZM13.1599 96.6978V96.2691L14.0746 95.7831H15.1243V94.8076L13.1599 93.7681V92.8568L15.1243 93.8963V93.3394L16.0356 92.8568H18V93.7681H16.0356L16.0356 95.7831H18V96.6978H13.1599ZM18 91.477H17.0887V88.5473H16.0356V90.9943L15.9242 91.0517L15.1243 91.477H14.0746L13.2713 91.0517L13.1599 90.9943L13.1599 87.636H14.0746V90.5623H15.1243V88.1186L15.2357 88.0612L16.0356 87.636H17.0887L17.8886 88.0612L18 88.1186V91.477ZM18 85.3415V86.2562H13.1599V85.8275L14.0746 85.3415H15.1243V83.3265H13.1599V82.4152H18V82.8438L17.0887 83.3265H16.0356V85.3415H18ZM14.0746 81.0253V81.0286L13.1599 80.546V77.6703L14.0746 77.1877H17.0887L18 77.6703V80.546L17.0887 81.0286L14.0746 81.0253ZM17.0887 80.114V78.099H14.0746V80.114H17.0887ZM18 75.3792V75.8079H14.0746L13.2713 75.3826L13.1599 75.3252V71.9669H13.6865H14.5978L15.6508 72.5238L16.3191 72.8782L16.5622 73.0064V74.8932H17.0887L18 75.3792ZM14.0746 74.8932H15.6508V73.4351L14.5978 72.8782H14.0746V74.8932Z",
+    fill: "white"
+  }))), _defs || (_defs = /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("linearGradient", {
+    id: "paint0_linear_5790_98",
+    x1: 125,
+    y1: 0,
+    x2: 125,
+    y2: 324.597,
+    gradientUnits: "userSpaceOnUse"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: 0.524038
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: 1,
+    stopColor: "#0052BE"
+  })), /*#__PURE__*/React.createElement("clipPath", {
+    id: "clip0_5790_98"
+  }, /*#__PURE__*/React.createElement("rect", {
+    width: 250,
+    height: 324.58,
+    fill: "white"
+  })))));
+}
+const ForwardRef = /*#__PURE__*/React.forwardRef(SvgBlueCard);
+export default __webpack_public_path__ + "static/media/blueCard.a8e1dfff1a51ca2d5b19c8ce3b17c362.svg";
+export { ForwardRef as ReactComponent };

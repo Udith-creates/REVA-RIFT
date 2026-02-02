@@ -1,0 +1,51 @@
+.leaveContainer {
+    /* background-color: #f8f9fa;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15); */
+    max-width: 200px;
+}
+
+.leaveContainer h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.leaveForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.leaveForm label {
+    font-weight: 600;
+}
+
+.leaveForm input {
+    padding: 10px;
+    border: 1.5px solid #bbb;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.leaveForm button {
+    padding: 10px 16px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.leaveForm button:hover {
+    background-color: #e63946;
+}
+
+.error {
+    color: red;
+    font-size: 0.9rem;
+    text-align: center;
+}

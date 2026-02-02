@@ -1,0 +1,82 @@
+.appWrapper {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100px;
+}
+
+/* Layout */
+
+.container {
+    width: 100%;
+    max-width: 100vw;
+    translate: 0 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.info-text {
+    text-align: center;
+    color: #9CA3AF;
+    margin-top: 1.5rem;
+}
+
+/* Carousel Animation */
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.animateScroll {
+    animation: scroll 15s linear infinite;
+}
+
+/* Carousel Structure */
+
+.carouselViewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+.carouselTrack {
+    display: flex;
+    width: max-content;
+}
+
+.slide {
+    padding: 0 3.25rem;
+    @media (max-width: 480px) {
+        padding: 0 1.75rem;
+    }
+}
+
+.slideImage {
+    width: 100%;
+    height: 6rem;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    @media (max-width: 480px) {
+        height: 4rem;
+    }
+}
+
+/* Visual Effects */
+
+.fadeMask {
+    mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+}

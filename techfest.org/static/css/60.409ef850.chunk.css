@@ -1,0 +1,514 @@
+.Robowars_cont__KVHTG {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 90vh;
+    position: relative;
+    top: 9rem;
+    width: 100%;
+    z-index: 1;
+    @media (max-width: 1024px) {
+        min-height:92vh;
+        top: 10rem
+    }
+    @media (max-width:768px) {
+        min-height: 80vh;
+        top: 7rem
+    }
+    @media (max-width:480px) {
+        min-height: 70vh;
+        top: 3rem
+    }
+}
+
+.Robowars_wrapper__qwFTx {
+    align-items: center;
+    color: #fff;
+    display: flex;
+    gap: 0;
+    justify-content: center;
+    margin: 0;
+    padding: 2rem 0 0
+}
+
+.Robowars_rightPanel__zIte7 {
+    align-items: center;
+    display: flex;
+    flex: 1 1;
+    flex-direction: column;
+    height: 100px;
+    width: 65vw
+}
+
+.Robowars_customBoxWrapper__D6FH7 {
+    height: 400px;
+    position: relative;
+    width: 100%
+}
+
+.Robowars_leftShutter__F1X5u,
+.Robowars_rightShutter__cwiSu {
+    height: 100%;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    transition: transform .5s ease-in-out;
+    z-index: 2
+}
+
+.Robowars_leftShutter__F1X5u {
+    left: 0;
+    transform: translateX(0)
+}
+
+.Robowars_rightShutter__cwiSu {
+    right: 0;
+    transform: translateX(0)
+}
+
+.Robowars_customBox__jaza\+ {
+    background: #0003;
+    border: 2px solid #f4030f;
+    box-shadow: 0 0 15px #f4030f;
+    -webkit-clip-path: polygon(25px 0, 100% 0, 100% calc(88% - 12px), calc(100% - 45px) 100%, .6% 100%, 0 calc(13% - 12px));
+    clip-path: polygon(25px 0, 100% 0, 100% calc(88% - 12px), calc(100% - 45px) 100%, .6% 100%, 0 calc(13% - 12px));
+    height: 300px;
+    overflow-y: scroll;
+    padding: 20px;
+    position: relative;
+    scrollbar-width: none;
+    @media (max-width: 768px) {
+        height:250px
+    }
+}
+
+.Robowars_content__EHf3o,
+.Robowars_customBox__jaza\+ {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 1
+}
+
+.Robowars_content__EHf3o {
+    font-size: 30px;
+    transition: opacity .2s ease-in-out;
+    white-space: pre-wrap;
+    @media (max-width: 768px) {
+        font-size:20px
+    }
+    @media (max-width:480px) {
+        font-size: 18px
+    }
+}
+
+.Robowars_contactsContainer__W\+Oy3 {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 0
+}
+
+.Robowars_contact__1hepA {
+    background-color: #ff1e1e40;
+    border: 2px solid #ff1e1e;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #ff1e1e;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-evenly;
+    margin-bottom: 6rem;
+    margin-top: 4rem;
+    overflow: hidden;
+    padding: 1rem 2rem;
+    position: relative;
+    width: 80vw
+}
+
+.Robowars_contact__1hepA span {
+    align-items: center;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+    font-weight: 500;
+    position: relative;
+    text-align: center;
+    z-index: 2
+}
+
+.Robowars_contact__1hepA a {
+    color: #fff;
+    text-decoration: none
+}
+
+.Robowars_contact__1hepA a:hover {
+    color: #ff8080;
+    text-decoration: underline
+}
+
+.Robowars_contact__1hepA:before {
+    animation: Robowars_shine__i1gcC 3s linear infinite;
+    background: linear-gradient(120deg, #fff0 30%, #fff6 50%, #fff0 70%);
+    content: "";
+    height: 100%;
+    left: -75%;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    transform: skewX(-20deg);
+    width: 150%;
+    z-index: 1
+}
+
+@keyframes Robowars_shine__i1gcC {
+    0% {
+        left: -75%
+    }
+    to {
+        left: 100%
+    }
+}
+
+.Robowars_partners__m0K-s {
+    align-items: end;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    width: 100vw
+}
+
+.Robowars_partnerItem__ExUwH {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center
+}
+
+.Robowars_partnerimg__CmGfs {
+    height: auto;
+    width: 300px
+}
+
+.Robowars_partnerText__vRMWt {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: .5px;
+    margin-top: .5rem
+}
+
+.Robowars_deadlineText__zjY7- {
+    color: #ff4040;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+    text-shadow: 0 0 10px #ff3232b3;
+    z-index: 3
+}
+
+.Robowars_deadlineText__zjY7- span {
+    color: #fff;
+    font-weight: 600
+}
+
+@media (max-width:1024px) {
+    .Robowars_deadlineText__zjY7- {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem
+    }
+}
+
+@media (max-width:768px) {
+    .Robowars_deadlineText__zjY7- {
+        font-size: 1.3rem;
+        margin-bottom: 1.2rem
+    }
+}
+
+@media (max-width:480px) {
+    .Robowars_deadlineText__zjY7- {
+        font-size: 1rem;
+        margin-bottom: 1rem
+    }
+}
+
+.Cards_cardsContainer__NWFqK {
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 0 auto;
+    width: 100%;
+    @media (min-width: 750px) {
+        padding-bottom:0;
+        padding-left: 60px;
+        padding-right: 60px;
+        padding-top: 0
+    }
+}
+
+.Cards_card__iYedQ,
+.Cards_cardsContainer__NWFqK {
+    align-items: center;
+    display: flex;
+    justify-content: center
+}
+
+.Cards_card__iYedQ {
+    height: 324px;
+    position: relative;
+    width: 250px
+}
+
+.Cards_compiCard__1lFVD {
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 10
+}
+
+.Cards_chotuLeft__x9AL6 {
+    left: 13px;
+    z-index: 9
+}
+
+.Cards_chotuLeft__x9AL6,
+.Cards_chotuRight__jxuzR {
+    position: absolute;
+    transition: transform .4s ease, scale .4s ease
+}
+
+.Cards_chotuRight__jxuzR {
+    right: 22px;
+    z-index: 8
+}
+
+.Cards_cardInfo__jVFK8 {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 324px;
+    justify-content: center;
+    position: absolute;
+    width: 250px;
+    z-index: 11
+}
+
+.Cards_card__iYedQ:hover {
+    .Cards_chotuLeft__x9AL6 {
+        transform: translateX(-14px)
+    }
+    .Cards_chotuRight__jxuzR {
+        transform: translateX(22px)
+    }
+}
+
+.Cards_name__dFXLr {
+    bottom: 3%;
+    color: #fff;
+    font-family: Kensmark-03-Bold;
+    font-size: 20px;
+    margin: 0 20px;
+    position: absolute;
+    text-align: center;
+    transform-origin: center;
+    transition: transform .4s ease, scale .4s ease;
+    z-index: 5
+}
+
+.Cards_image__agPRi {
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 94%, 93% 100%, 7% 100%, 0 94%, 0 0, 100% 0);
+    clip-path: polygon(0 0, 100% 0, 100% 94%, 93% 100%, 7% 100%, 0 94%, 0 0, 100% 0);
+    height: 253px;
+    left: 12%;
+    position: absolute;
+    top: 9.7%;
+    width: 189px;
+    z-index: 1
+}
+
+.Cards_btn__8fEXj,
+.Cards_card__iYedQ:hover .Cards_explore__JiN9P,
+.Cards_closed__f4yri,
+.Cards_registered__5NuYo {
+    background-color: #fff;
+    color: #150b40
+}
+
+.Cards_oiii__k8dYM {
+    bottom: .8%;
+    font-weight: 800;
+    left: 32%;
+    position: absolute
+}
+
+.Cards_prize__ta7ao {
+    bottom: -3.5%;
+    font-size: 14px;
+    left: 32%;
+    position: absolute
+}
+
+.Cards_actions__20rZp {
+    align-items: center;
+    bottom: 13%;
+    display: flex;
+    justify-content: space-evenly;
+    left: 5%;
+    position: absolute;
+    width: 225px;
+    z-index: 15
+}
+
+.Cards_btn__8fEXj,
+.Cards_closed__f4yri,
+.Cards_explore__JiN9P,
+.Cards_registered__5NuYo {
+    background-color: #150b40;
+    border: 2px solid #6c36e2;
+    color: #fff;
+    cursor: pointer;
+    font-family: Kensmark-03-Bold, sans-serif;
+    font-size: .95rem;
+    padding: 5px 9px;
+    text-decoration: none;
+    transition: all .3s ease
+}
+
+.Cards_btn__8fEXj,
+.Cards_registered__5NuYo {
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%, 0 60%, 0 0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%, 0 60%, 0 0)
+}
+
+.Cards_explore__JiN9P {
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 60%, 85% 100%, 0 100%, 0 0);
+    clip-path: polygon(0 0, 100% 0, 100% 60%, 85% 100%, 0 100%, 0 0)
+}
+
+.Cards_card__iYedQ:hover .Cards_btn__8fEXj,
+.Cards_card__iYedQ:hover .Cards_closed__f4yri,
+.Cards_card__iYedQ:hover .Cards_explore__JiN9P,
+.Cards_card__iYedQ:hover .Cards_registered__5NuYo {
+    background-color: #fff;
+    color: #150b40
+}
+
+.Cards_card__iYedQ:hover .Cards_btn__8fEXj:hover,
+.Cards_card__iYedQ:hover .Cards_closed__f4yri:hover,
+.Cards_card__iYedQ:hover .Cards_explore__JiN9P:hover,
+.Cards_card__iYedQ:hover .Cards_registered__5NuYo:hover {
+    background-color: #150b40;
+    color: #fff
+}
+
+.Cards_btn__8fEXj a,
+.Cards_btn__8fEXj button,
+.Cards_closed__f4yri a,
+.Cards_explore__JiN9P a,
+.Cards_registered__5NuYo a {
+    color: inherit !important;
+    text-decoration: none !important
+}
+
+.Cards_btn__8fEXj a:active,
+.Cards_btn__8fEXj a:focus,
+.Cards_btn__8fEXj a:hover,
+.Cards_explore__JiN9P a:active,
+.Cards_explore__JiN9P a:focus,
+.Cards_explore__JiN9P a:hover {
+    color: inherit !important;
+    outline: none;
+    text-decoration: none !important
+}
+
+.Cards_btn__8fEXj button:active,
+.Cards_btn__8fEXj button:focus {
+    color: inherit !important;
+    outline: none
+}
+
+.OurReach_ourReach__PiMeX {
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+    z-index: 10
+}
+
+.OurReach_ourReach__PiMeX,
+.OurReach_reachCard__ih6Bd {
+    align-items: center;
+    display: flex;
+    justify-content: center
+}
+
+.OurReach_reachCard__ih6Bd {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 600;
+    height: 120px;
+    margin: 0 2rem;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    width: 300px
+}
+
+.OurReach_reachImg__2MVNH {
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    transition: all 1s ease;
+    width: 130px
+}
+
+.OurReach_center__mTsJR {
+    left: 50%;
+    opacity: 1;
+    transform: translate(-50%, -50%)
+}
+
+.OurReach_leftMove__x\+fR0 {
+    left: 0;
+    opacity: 1;
+    transform: translateY(-50%)
+}
+
+.OurReach_rightMove__Sm2bZ {
+    opacity: 1;
+    right: 0;
+    transform: translateY(-50%)
+}
+
+.OurReach_reachText__AIqHm {
+    margin: 0 1rem;
+    opacity: 0;
+    position: relative;
+    transition: all 1s ease;
+    z-index: 1
+}
+
+.OurReach_textVisible__5fvIn {
+    opacity: 1;
+    transform: translateY(0)
+}
+
+@media (max-width:700px) {
+    .OurReach_ourReach__PiMeX {
+        flex-direction: column
+    }
+    .OurReach_reachCard__ih6Bd {
+        height: 100px;
+        width: 300px
+    }
+    .OurReach_reachText__AIqHm {
+        font-size: 1.4rem
+    }
+}
+
+/*# sourceMappingURL=60.409ef850.chunk.css.map*/

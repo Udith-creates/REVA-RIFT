@@ -1,0 +1,251 @@
+/* Media component styles */
+
+.media {
+    font-family: 'Avenir LT Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    padding: 120px 0 50px 0;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Fixed background */
+
+.mediaFixedBg {
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #000000;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    z-index: -1;
+}
+
+/* Container styles */
+
+.container {
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+/* Print media section */
+
+.printSection {
+    margin-bottom: 60px;
+}
+
+.printGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Card styles */
+
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cardImage {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .cardImage {
+    transform: scale(1.02);
+}
+
+.cardBody {
+    padding: 12px;
+    text-align: center;
+    background: #fff;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logoImage {
+    max-height: 40px;
+    max-width: 100%;
+    height: auto;
+    width: auto;
+    object-fit: contain;
+}
+
+.imagePopup {
+    text-decoration: none;
+    display: block;
+}
+
+/* TV Coverage section */
+
+.tvSection {
+    margin-bottom: 60px;
+    padding: 40px 0;
+}
+
+.sectionTitle {
+    color: #ffffff;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.videoGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.videoCard {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.videoCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.videoIframe {
+    width: 100%;
+    height: 250px;
+    border: none;
+    display: block;
+}
+
+/* Responsive design */
+
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 15px;
+    }
+    .printGrid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .media {
+        padding: 80px 0 30px 0;
+    }
+    .container {
+        padding: 0 10px;
+    }
+    .printGrid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .column {
+        gap: 12px;
+    }
+    .sectionTitle {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+    .videoGrid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .videoIframe {
+        height: 220px;
+    }
+    .cardImage {
+        max-height: 250px;
+    }
+    .cardBody {
+        padding: 10px;
+        min-height: 50px;
+    }
+    .logoImage {
+        max-height: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .media {
+        padding: 60px 0 20px 0;
+    }
+    .sectionTitle {
+        font-size: 1.8rem;
+    }
+    .videoIframe {
+        height: 200px;
+    }
+    .cardImage {
+        max-height: 200px;
+    }
+    .logoImage {
+        max-height: 30px;
+    }
+}
+
+/* Loading states */
+
+.cardImage {
+    background: #f0f0f0;
+}
+
+.cardImage:not([src]) {
+    opacity: 0.5;
+}
+
+/* Accessibility improvements */
+
+.card:focus-within {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+.imagePopup:focus {
+    outline: none;
+}
+
+/* Print styles */
+
+@media print {
+    .mediaFixedBg {
+        display: none;
+    }
+    .tvSection {
+        display: none;
+    }
+    .card {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+}

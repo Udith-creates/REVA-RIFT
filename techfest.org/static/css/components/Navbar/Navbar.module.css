@@ -1,0 +1,292 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 95vw;
+    padding: 15px 2vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: none;
+    z-index: 999;
+    transition: top 0.3s ease;
+}
+
+.hide {
+    top: -100px;
+}
+
+.leftSection {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.logo {
+    width: 70px;
+    font-weight: bold;
+    color: white;
+    @media (max-width: 700px) {
+        margin-left: 2.5rem;
+    }
+}
+
+.navLinks {
+    font-family: "Kensmark-03-Bold", sans-serif;
+    display: flex;
+    gap: 60px;
+    font-size: 25px;
+    position: relative;
+    backdrop-filter: blur(10px);
+    padding: 15px 30px;
+    border-radius: 5px;
+}
+
+.link {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Underline effect */
+
+.link::after {
+    content: "";
+    position: absolute;
+    left: 25%;
+    bottom: -6px;
+    width: 0;
+    height: 3px;
+    background: #ffffff;
+    border-radius: 2px;
+    transition: width 0.4s ease, left 0.4s ease;
+}
+
+.active::after {
+    width: 50%;
+    left: 25%;
+    /* center underline */
+}
+
+/* Fancy animation when switching */
+
+.link.active {
+    color: #ffffff;
+    text-shadow: 0 0 6px #ffffff, 0 0 12px rgba(255, 255, 255, 0.6);
+    animation: pulseGlow 0.8s ease forwards;
+}
+
+@keyframes pulseGlow {
+    0% {
+        text-shadow: 0 0 2px #ffffff;
+    }
+    50% {
+        text-shadow: 0 0 5px #00eaff, 0 0 20px rgba(255, 255, 255, 0.8);
+    }
+    100% {
+        text-shadow: 0 0 2px #ffffff, 0 0 12px rgba(255, 255, 255, 0.6);
+    }
+}
+
+.sign-in-button {
+    font-family: "Kensmark-03-Bold", sans-serif;
+    color: white;
+    font-size: 13px;
+    padding: 10px 10px 10px 20px;
+    background: #4c1d95;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+    text-transform: uppercase;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 27% 100%, 26% 99%, 25% 98%, 24% 97%, 23% 96%, 0.5% 15%, 0.4% 14%, 0.3% 13%, 0.2% 12%, 0.1% 11%, 0% 10%);
+    transition: background 0.3s, transform 0.2s;
+}
+
+.sign-in-button span {
+    display: inline-block;
+    transition: transform 0.2s ease, text-shadow 0.2s ease;
+}
+
+.sign-in-button:hover span {
+    transform: scale(1.05);
+    text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+}
+
+.avatarImage {
+    width: auto;
+    height: 60px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    background-color: transparent;
+}
+
+/* Add these styles to your Navbar.module.css file */
+
+/* Auth buttons container */
+
+.authButtons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* Sign Up button styling */
+
+.sign-up-button {
+    padding: 8px 20px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.sign-up-button:hover {
+    background-color: #fff;
+    color: #000;
+    transform: translateY(-2px);
+}
+
+/* Modal overlay */
+
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Modal content box */
+
+.modalContent {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 450px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Close button (X) */
+
+.closeButton {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 32px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+.closeButton:hover {
+    transform: rotate(90deg);
+}
+
+/* Modal title */
+
+.modalTitle {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 20px 0;
+    text-align: center;
+}
+
+/* Modal text */
+
+.modalText {
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 30px 0;
+    text-align: center;
+    opacity: 0.95;
+}
+
+/* OK button */
+
+.modalOkButton {
+    display: block;
+    width: 100%;
+    padding: 12px 24px;
+    background-color: #fff;
+    color: #667eea;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modalOkButton:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 700px) {
+    .authButtons {
+        gap: 8px;
+    }
+    .sign-in-button,
+    .sign-up-button {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+    .modalContent {
+        padding: 30px 20px;
+    }
+    .modalTitle {
+        font-size: 24px;
+    }
+    .modalText {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,39 @@
+var _path, _path2, _path3;
+const _excluded = ["title", "titleId"];
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+import * as React from "react";
+function SvgRightShutter(_ref, svgRef) {
+  let {
+      title,
+      titleId
+    } = _ref,
+    props = _objectWithoutProperties(_ref, _excluded);
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    width: 79,
+    height: 401,
+    viewBox: "0 0 79 401",
+    fill: "none",
+    xmlns: "http://www.w3.org/2000/svg",
+    ref: svgRef,
+    "aria-labelledby": titleId
+  }, props), title ? /*#__PURE__*/React.createElement("title", {
+    id: titleId
+  }, title) : null, _path || (_path = /*#__PURE__*/React.createElement("path", {
+    d: "M0 399.793H28.5L71.5 350.138V0.983887H0",
+    stroke: "#6C36E2",
+    strokeWidth: 1.96795
+  })), _path2 || (_path2 = /*#__PURE__*/React.createElement("path", {
+    d: "M71.3281 0.42334V351.457L78.6719 343.523V0.42334H71.3281Z",
+    fill: "#6C36E2",
+    stroke: "#6C36E2",
+    strokeWidth: 0.655985
+  })), _path3 || (_path3 = /*#__PURE__*/React.createElement("path", {
+    d: "M5.34259 8.20377L1 4.89622L68 4.89648V72.4127L64.2778 65.8459V20.6078L53.7315 8.20377H5.34259Z",
+    fill: "#6C36E2"
+  })));
+}
+const ForwardRef = /*#__PURE__*/React.forwardRef(SvgRightShutter);
+export default __webpack_public_path__ + "static/media/rightShutter.31148ecff082784b78dd4d471a46574b.svg";
+export { ForwardRef as ReactComponent };

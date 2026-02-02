@@ -1,0 +1,40 @@
+/* ScheduleTable.module.css */
+
+.wrapper {
+    overflow-x: auto;
+    margin: 100px 100px 0 100px;
+    padding: 10px;
+    background: #000000;
+    /* Deep black background */
+    border-radius: 8px;
+}
+
+.table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 200px;
+    background: #000000;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    font-size: 14px;
+    color: #ffffff
+}
+
+.table th,
+.table td {
+    width: 0px;
+    border: 1px solid #d4af37;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.table th {
+    background: #1a1a1a;
+    color: #d4af37;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table tr:nth-child(even) td {
+    background: #0a0a0a;
+}

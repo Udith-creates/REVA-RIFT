@@ -1,0 +1,47 @@
+var _g, _defs;
+const _excluded = ["title", "titleId"];
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+import * as React from "react";
+function SvgLeftShutter(_ref, svgRef) {
+  let {
+      title,
+      titleId
+    } = _ref,
+    props = _objectWithoutProperties(_ref, _excluded);
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    width: 77,
+    height: 401,
+    viewBox: "0 0 77 401",
+    fill: "none",
+    xmlns: "http://www.w3.org/2000/svg",
+    ref: svgRef,
+    "aria-labelledby": titleId
+  }, props), title ? /*#__PURE__*/React.createElement("title", {
+    id: titleId
+  }, title) : null, _g || (_g = /*#__PURE__*/React.createElement("g", {
+    clipPath: "url(#clip0_5198_121)"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M76.5 1.19141H26.5L5 30.9932V400.001H76.5",
+    stroke: "#763819",
+    strokeWidth: 1.96795
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M4.26367 398.756L0.328125 395.411V71.2256L4.26367 67.5449V398.756Z",
+    fill: "#763819",
+    stroke: "#763819",
+    strokeWidth: 0.655985
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M69.7222 391.654L74 395.238H8V328.572L11.6667 335.023V379.468L22.0556 391.654H69.7222Z",
+    fill: "#763819"
+  }))), _defs || (_defs = /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("clipPath", {
+    id: "clip0_5198_121"
+  }, /*#__PURE__*/React.createElement("rect", {
+    width: 77,
+    height: 401,
+    fill: "white"
+  })))));
+}
+const ForwardRef = /*#__PURE__*/React.forwardRef(SvgLeftShutter);
+export default __webpack_public_path__ + "static/media/leftShutter.e2b17e7128fa682e6f2270d3f9b16156.svg";
+export { ForwardRef as ReactComponent };

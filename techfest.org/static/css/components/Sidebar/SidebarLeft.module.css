@@ -1,0 +1,193 @@
+/* Desktop Sidebar */
+
+.sidebar {
+    position: fixed;
+    left: 10px;
+    top: 40%;
+    transform: translateY(-50%);
+    width: 55px;
+    height: 50vh;
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(12px);
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 1px;
+    z-index: 998;
+    transition: left 0.3s ease, opacity 0.3s ease;
+    border-radius: 0 7px 7px 0;
+    @media (min-width: 700px) {
+        font-family: "Kensmark-03-Bold", sans-serif;
+    }
+}
+
+/* Scroll hide effect on desktop only */
+
+.hide {
+    left: -70px;
+    opacity: 0;
+}
+
+/* Inner visuals */
+
+.sidebarInner {
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(12px);
+    padding: 20px 15px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    clip-path: polygon( 20px 0%, 100% 0%, 100% 100%, 10px 100%, 0% calc(100% - 10px), 0% 10px);
+    border-radius: 0 7px 7px 0;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transition: filter 0.3s;
+}
+
+.labelledIcon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 11px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.2s;
+    cursor: pointer;
+    gap: 2px;
+}
+
+.labelledIcon:hover img {
+    filter: brightness(0) saturate(100%) invert(55%) sepia(94%) saturate(748%) hue-rotate(126deg) brightness(101%) contrast(101%);
+}
+
+.labelledIcon:hover {
+    color: #00f8f1;
+}
+
+.hoverItem {
+    position: relative;
+}
+
+.hoverMenu {
+    position: absolute;
+    left: 100%;
+    top: 0;
+    background-color: rgba(20, 20, 20, 0.95);
+    backdrop-filter: blur(8px);
+    padding: 12px 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    white-space: nowrap;
+    clip-path: polygon( 15px 0%, 100% 0%, 100% 100%, 15px 100%, 0% calc(100% - 15px), 0% 15px);
+    z-index: 999;
+}
+
+.hoverMenu a {
+    color: white;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.hoverMenu a:hover {
+    color: #00f8f1;
+}
+
+/* Mobile styles */
+
+@media (max-width: 700px) {
+    .sidebar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        top: auto;
+        transform: none;
+        width: 100vw;
+        height: 60px;
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 4px 0 0 0;
+        background: rgba(0, 0, 0, 0.25);
+        backdrop-filter: blur(12px);
+        border-radius: 12px 12px 0 0;
+        transition: none;
+    }
+    .hoverMenu {
+        display: none;
+    }
+    /* .mobileMenu { */
+    /* position: fixed; */
+    /* backdrop-filter: blur(10px); */
+    /* padding: 12px 18px; */
+    /* border-radius: 10px; */
+    /* flex-direction: column;
+    gap: 10px;
+    z-index: 9999; */
+    /* } */
+    .hoverMenu {
+        display: flex !important;
+        position: absolute;
+        left: 50%;
+        top: -400%;
+        background-color: rgba(20, 20, 20, 0.95);
+        backdrop-filter: blur(8px);
+        padding: 12px 15px;
+        border-radius: 10px;
+        display: flex;
+        transform: translateX(-50%);
+        flex-direction: column;
+        gap: 10px;
+        white-space: nowrap;
+        clip-path: none;
+        /* clip-path: polygon(15px 0%, 100% 0%, 100% 100%, 15px 100%, 0% calc(100% - 15px), 0% 15px); */
+        /* z-index: 999; */
+    }
+    .mobileMenuAboutUs {
+        top: -340%;
+    }
+    .mobileMenuEvents {
+        top: -490%;
+        left: 100%;
+    }
+    .mobileMenu a {
+        color: white;
+        font-size: 14px;
+        text-align: center;
+    }
+    .mobileMenu a:hover {
+        .mobileMenu span {
+            color: #00f8f1;
+        }
+    }
+    .labelledIcon span {
+        display: block;
+        font-size: 10px;
+    }
+    .hide {
+        left: 10px !important;
+        opacity: 1 !important;
+    }
+}

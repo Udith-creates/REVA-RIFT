@@ -1,0 +1,105 @@
+.pass {
+    width: 360px;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: #e5e7eb;
+    font-family: "Inter", sans-serif;
+    border: 1px solid #1e293b;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+    font-family: Candara, Calibri, Segoe, "Segoe UI", Optima, Arial, sans-serif;
+    /* border-radius: 16px; */
+}
+
+/* Logo on top */
+
+.logoContainer {
+    display: flex;
+    justify-content: center;
+    padding: 16px 0;
+    background: #020617;
+}
+
+.logo {
+    height: 60px;
+    object-fit: contain;
+}
+
+/* BODY */
+
+.body {
+    padding: 18px;
+    text-align: center;
+    background-image: linear-gradient( rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 100% 28px;
+}
+
+.avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #38bdf8;
+    margin-bottom: 10px;
+}
+
+.name {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 4px 0;
+    color: #38bdf8;
+    /* matching pass theme */
+}
+
+.tfid {
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.meta {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 14px;
+}
+
+.qr {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 12px;
+    display: inline-block;
+    border: 1px solid #1e293b;
+    margin-bottom: 10px;
+}
+
+.disclaimer {
+    font-size: 11px;
+    color: #fca5a5;
+    margin-top: 8px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 10px;
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 1px;
+    background: #020617;
+    border-top: 1px solid #1e293b;
+    color: #94a3b8;
+}
+
+.downloadBtn {
+    align-self: center;
+    margin-top: 8px;
+    padding: 8px 16px;
+    /* background: #ffcc00; */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 700;
+}

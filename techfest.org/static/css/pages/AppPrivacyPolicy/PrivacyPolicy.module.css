@@ -1,0 +1,70 @@
+.pageWrapper {
+    position: relative;
+    min-height: 100vh;
+    background: #050913;
+    display: flex;
+    justify-content: center;
+    padding: 60px 12px;
+    overflow: hidden;
+}
+
+.gridBackground {
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(#00eaff0d 1px, transparent 1px), linear-gradient(90deg, #00eaff0d 1px, transparent 1px);
+    background-size: 55px 55px;
+    filter: drop-shadow(0 0 6px #00eaff33);
+}
+
+.contentCard {
+    width: 100%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(0, 255, 255, 0.25);
+    border-radius: 18px;
+    padding: 28px;
+    z-index: 10;
+    animation: fadeSlide 0.6s ease-out;
+    text-shadow: 0 0 3px #00161a;
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #00eaff;
+    margin-bottom: 14px;
+    text-shadow: 0 0 10px #00eaffaa;
+}
+
+.sectionTitle {
+    color: #00eaff;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    text-shadow: 0 0 6px #00eaff88;
+}
+
+.para {
+    color: #eafcff;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.footerSpace {
+    height: 24px;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

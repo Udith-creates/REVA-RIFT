@@ -1,0 +1,67 @@
+var _g, _defs;
+const _excluded = ["title", "titleId"];
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+import * as React from "react";
+function SvgRectangle(_ref, svgRef) {
+  let {
+      title,
+      titleId
+    } = _ref,
+    props = _objectWithoutProperties(_ref, _excluded);
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    width: 172,
+    height: 36,
+    viewBox: "0 0 172 36",
+    fill: "none",
+    xmlns: "http://www.w3.org/2000/svg",
+    ref: svgRef,
+    "aria-labelledby": titleId
+  }, props), title ? /*#__PURE__*/React.createElement("title", {
+    id: titleId
+  }, title) : null, _g || (_g = /*#__PURE__*/React.createElement("g", {
+    filter: "url(#filter0_d_1216_2131)"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M4 4.68519C4 2.64992 5.64992 1 7.68519 1H163.937C165.972 1 167.622 2.64992 167.622 4.68519V19.8412C167.622 20.6758 167.339 21.4857 166.819 22.1384L162.449 27.6194C161.75 28.4965 160.69 29.0074 159.568 29.0074H11.9071C10.7672 29.0074 9.69142 28.4799 8.99346 27.5786L4.7715 22.1266C4.27138 21.4808 4 20.6871 4 19.8703V4.68519Z",
+    fill: "#150B40"
+  }))), _defs || (_defs = /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("filter", {
+    id: "filter0_d_1216_2131",
+    x: 0.314812,
+    y: 0.262962,
+    width: 170.993,
+    height: 35.3777,
+    filterUnits: "userSpaceOnUse",
+    colorInterpolationFilters: "sRGB"
+  }, /*#__PURE__*/React.createElement("feFlood", {
+    floodOpacity: 0,
+    result: "BackgroundImageFix"
+  }), /*#__PURE__*/React.createElement("feColorMatrix", {
+    in: "SourceAlpha",
+    type: "matrix",
+    values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+    result: "hardAlpha"
+  }), /*#__PURE__*/React.createElement("feOffset", {
+    dy: 2.94815
+  }), /*#__PURE__*/React.createElement("feGaussianBlur", {
+    stdDeviation: 1.84259
+  }), /*#__PURE__*/React.createElement("feComposite", {
+    in2: "hardAlpha",
+    operator: "out"
+  }), /*#__PURE__*/React.createElement("feColorMatrix", {
+    type: "matrix",
+    values: "0 0 0 0 0.321569 0 0 0 0 0.992157 0 0 0 0 0.956863 0 0 0 1 0"
+  }), /*#__PURE__*/React.createElement("feBlend", {
+    mode: "normal",
+    in2: "BackgroundImageFix",
+    result: "effect1_dropShadow_1216_2131"
+  }), /*#__PURE__*/React.createElement("feBlend", {
+    mode: "normal",
+    in: "SourceGraphic",
+    in2: "effect1_dropShadow_1216_2131",
+    result: "shape"
+  })))));
+}
+const ForwardRef = /*#__PURE__*/React.forwardRef(SvgRectangle);
+export default __webpack_public_path__ + "static/media/rectangle.6da6308e34866cfa1f65653e39f92326.svg";
+export { ForwardRef as ReactComponent };

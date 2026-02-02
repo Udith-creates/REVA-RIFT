@@ -1,0 +1,84 @@
+.ourReach {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    /* gap: 5rem; */
+    margin-bottom: 3rem;
+    z-index: 10;
+}
+
+.reachCard {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    /* fixed width for all cards */
+    height: 120px;
+    /* fixed height */
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: white;
+    overflow: hidden;
+    margin: 0 2rem;
+}
+
+.reachImg {
+    width: 130px;
+    transition: all 1s ease;
+    position: absolute;
+    top: 50%;
+    /* transform: translateY(-50%); */
+    opacity: 0;
+}
+
+/* initial state: images in center */
+
+.center {
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 1;
+}
+
+/* animated moves */
+
+.leftMove {
+    left: 0;
+    transform: translate(0, -50%);
+    opacity: 1;
+}
+
+.rightMove {
+    right: 0;
+    transform: translate(0, -50%);
+    opacity: 1;
+}
+
+.reachText {
+    margin: 0 1rem;
+    opacity: 0;
+    /* transform: translateY(20px); */
+    transition: all 1s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.textVisible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 700px) {
+    .ourReach {
+        flex-direction: column;
+    }
+    .reachCard {
+        width: 300px;
+        height: 100px;
+    }
+    .reachText {
+        font-size: 1.4rem;
+    }
+}

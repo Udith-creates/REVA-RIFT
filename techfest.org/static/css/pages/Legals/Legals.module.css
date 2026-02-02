@@ -1,0 +1,136 @@
+@keyframes glow {
+    from {
+        text-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+    }
+    to {
+        text-shadow: 0 0 30px rgba(0, 255, 255, 0.8), 0 0 40px rgba(255, 0, 255, 0.5);
+    }
+}
+
+.container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a0d2e 50%, #16213e 100%);
+    color: #e0e0ff;
+    padding: 2rem;
+    padding-top: 6rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.backgroundEffect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(120, 0, 255, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(0, 150, 255, 0.1) 0%, transparent 50%), radial-gradient(circle at 40% 40%, rgba(255, 0, 150, 0.05) 0%, transparent 50%);
+    z-index: 0;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+    margin-top: 4rem;
+}
+
+.header:first-child {
+    margin-top: 0;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(255, 0, 255, 0.5);
+    margin-bottom: 1rem;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #b0b0ff;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.termsGrid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+}
+
+.termBox {
+    background: linear-gradient(135deg, rgba(75, 0, 130, 0.2), rgba(25, 25, 112, 0.2));
+    border: 2px solid rgba(138, 43, 226, 0.5);
+    border-radius: 12px;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.termBoxHover {
+    transform: translateY(-5px);
+    border-color: #6a5acd;
+    box-shadow: inset 0 0 0 1px rgba(106, 90, 205, 0.3), 0 4px 15px rgba(106, 90, 205, 0.2);
+}
+
+.termBoxActive {
+    border-color: #8a2be2;
+    background: linear-gradient(135deg, rgba(26, 13, 46, 0.8), rgba(22, 33, 62, 0.7));
+    box-shadow: inset 0 0 0 2px rgba(138, 43, 226, 0.4), 0 0 0 1px rgba(138, 43, 226, 0.6);
+}
+
+.termTitle {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.termContent {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #e8e8ff;
+    margin-top: 1rem;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.termContentVisible {
+    opacity: 1;
+    max-height: 500px;
+}
+
+.glowEffect {
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff);
+    border-radius: 12px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.glowEffectVisible {
+    opacity: 0.5;
+}

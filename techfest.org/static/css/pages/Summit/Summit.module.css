@@ -1,0 +1,812 @@
+.landing {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.bgImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    transition: filter 0.2s ease-out;
+    z-index: 1;
+    @media (max-width: 700px) {
+        background-position: calc(50% + 7rem);
+    }
+    @media (max-width: 480px) {
+        background-position: calc(50% + 15rem);
+    }
+}
+
+.overlay {
+    position: fixed;
+    z-index: 2;
+    top: 30%;
+    right: 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #fff;
+    text-align: left;
+    @media (max-width: 700px) {
+        top: 30%;
+        right: 0%;
+        /* font-size: 13px; */
+        /* scale: 0.7; */
+        padding: 1rem;
+    }
+}
+
+.overlay h1,
+.overlay h3,
+.overlay p,
+.preregBtn,
+.scrollDown {
+    pointer-events: auto;
+    margin: 0;
+    /* text-align: left; */
+}
+
+.overlay h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+    text-align: end;
+    @media (max-width: 700px) {
+        font-size: 2.5rem;
+    }
+}
+
+/* .overlay h3 {
+  font-size: 2rem;
+  margin-top: 1rem;
+  text-transform: uppercase;
+} */
+
+/* .overlay p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+} */
+
+.register {
+    position: fixed;
+    top: 65vh;
+    right: 8vw;
+    z-index: 2;
+    border: 1xp solid rgb(0, 183, 255);
+    background-color: #730ed7b2;
+    border-radius: 10px;
+    @media (max-width: 700px) {
+        top: 65%;
+        right: 5%;
+    }
+}
+
+.register2 {
+    /* position: fixed; 
+  top: 150px; 
+  right: 200px;  */
+    padding: 0 20px;
+    z-index: 2;
+    border: 1xp solid rgb(0, 183, 255);
+    background-color: #730ed7b2;
+    border-radius: 10px;
+}
+
+.register h1 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #ffffff;
+    font-family: "Kensmark-03-Bold", sans-serif;
+    text-transform: uppercase;
+    padding: 0px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.scrollDown {
+    position: fixed;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 11;
+}
+
+.scrollDown span {
+    display: block;
+    width: 20px;
+    height: 20px;
+    border-bottom: 3px solid #fff;
+    border-right: 3px solid #fff;
+    transform: rotate(45deg);
+    animation: arrowBounce 1.5s infinite;
+    opacity: 0.7;
+}
+
+.scrollDown span:nth-child(2) {
+    animation-delay: 0.2s;
+    opacity: 0.5;
+}
+
+.scrollDown p {
+    margin-top: 1rem;
+    font-size: 16px;
+    color: #fff;
+    opacity: 0.8;
+}
+
+.sponsorCarousel {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 0;
+    overflow: hidden;
+    position: relative;
+    top: 80%;
+    z-index: 10;
+}
+
+.cardsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 6rem 5rem 2rem 5rem;
+    gap: 3rem;
+}
+
+.card {
+    position: relative;
+    width: 250px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.frame {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.botWrapper {
+    position: absolute;
+    top: 20px;
+    left: 31px;
+    width: 180px;
+    height: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+.bot {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.rectangleWrapper {
+    position: absolute;
+    bottom: 10px;
+    left: 32px;
+    /* transform: translateX(-50%); */
+    width: 180px;
+    text-align: center;
+    z-index: 3;
+    transition: bottom 0.4s ease;
+}
+
+.rectangle {
+    width: 100%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    z-index: 5;
+}
+
+.botName {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    font-family: "Kensmark-03-Bold", sans-serif;
+    z-index: 6;
+}
+
+.card_reg {
+    /* flex: 1;
+  text-align: center; */
+    padding: 5px 9px;
+    text-decoration: none;
+    font-family: "Kensmark-03-Bold", sans-serif;
+    font-size: 0.95rem;
+    /* transition: background 0.2s ease; */
+    cursor: pointer;
+}
+
+.card_reg {
+    color: white;
+    background-color: #150b40;
+    border: 2px solid #6c36e2;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%, 0 60%, 0 0);
+    text-decoration: none;
+}
+
+.card_reg a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+}
+
+.description {
+    position: absolute;
+    bottom: 40px;
+    left: 120px;
+    transform: translateX(-50%);
+    width: 70%;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    text-align: center;
+    color: #fff;
+    background: #1E1347;
+    padding: 5px 4px 0 4px;
+    z-index: 2;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.card:hover .description {
+    opacity: 1;
+    /* fade in */
+}
+
+.card:hover .rectangleWrapper {
+    bottom: 68px;
+}
+
+@keyframes arrowBounce {
+    0% {
+        transform: rotate(45deg) translate(0, 0);
+        opacity: 0;
+    }
+    40% {
+        opacity: 1;
+    }
+    60% {
+        transform: rotate(45deg) translate(5px, 5px);
+        opacity: 0.8;
+    }
+    100% {
+        transform: rotate(45deg) translate(10px, 10px);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 700px) {
+    .scrollDown p {
+        opacity: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .scrollDown {
+        bottom: 5%;
+        left: 10%;
+        text-align: center;
+        scale: 0.8;
+    }
+}
+
+.SummitContainer {
+    padding: 1rem 0;
+    background-color: #000a12;
+    background-image: url("https://www.transparenttextures.com/patterns/binding-dark.png");
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 20;
+    @media (min-width: 700px) {
+        padding: 2rem 3rem;
+    }
+}
+
+/* ....................... */
+
+/* Desktop images visible on tablet/desktop, hidden on small screens */
+
+.desktopImages {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+/* Mobile carousel shown only on small screens */
+
+.mobileCarouselRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    align-items: stretch;
+    padding: 8px 0;
+}
+
+/* Item sizing for mobile carousel */
+
+.mobileCarouselItem {
+    width: calc(50% - 12px);
+    min-width: 160px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mobileCarouselImg {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+/* Hide mobile row on larger screens, hide desktop images on small screens */
+
+@media (min-width: 700px) {
+    .mobileCarouselRow {
+        display: none;
+    }
+}
+
+@media (max-width: 699px) {
+    .desktopImages {
+        display: none;
+    }
+}
+
+/* general details section ------------------------------------------*/
+
+.genDet {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 2rem 0 4rem 0;
+    padding: 1.5rem;
+    @media (max-width: 700px) {
+        padding: 0;
+        margin: 0;
+        scale: 0.85;
+    }
+}
+
+/* ......................... */
+
+.genCard {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.genImg {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.genHeading {
+    position: absolute;
+    top: 10px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Kensmark-03-Bold", sans-serif;
+    text-shadow: 0 0 10px rgba(108, 54, 226, 0.8);
+    text-align: center;
+    z-index: 2;
+    @media (max-width: 768px) {
+        font-size: 1.2rem;
+        translate: 0 -0.5rem;
+    }
+}
+
+/* ............................ */
+
+/* Hide mobile carousel on desktop */
+
+.mobileCarousel {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    .desktopImages {
+        display: none;
+    }
+    .mobileCarousel {
+        display: block;
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+        margin: 2rem 0;
+    }
+    .carouselTrack {
+        display: flex;
+        transition: transform 0.6s ease-in-out;
+        width: 100%;
+    }
+    .carouselItem {
+        /* ............ */
+        position: relative;
+        /* This makes the heading position correctly inside */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        /* ..................... */
+        min-width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    /*...................  */
+    .carouselHeading {
+        position: absolute;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: #fff;
+        font-size: 1.5rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-family: "Kensmark-03-Bold", sans-serif;
+        /* z-index: 2; */
+        /* background: rgba(0, 0, 0, 0.35);  */
+        padding: 4px 8px;
+        /* border-radius: 6px; */
+        z-index: 3;
+    }
+    /* .................. */
+    .carouselItem img {
+        width: 100%;
+        max-height: 280px;
+        object-fit: contain;
+        border-radius: 10px;
+        z-index: 1;
+        position: relative;
+        /* box-shadow: 0 0 15px rgba(108, 54, 226, 0.7); */
+    }
+    /* Dots */
+    .dots {
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+        gap: 8px;
+    }
+    .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #555;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    .dot.activeDot {
+        background: #5336e2;
+        box-shadow: 0 0 5px #6c36e2;
+    }
+}
+
+.icon {
+    color: #9fc9ff;
+    margin-left: 1rem;
+}
+
+/* .faqItem.open {
+  box-shadow: 0 0 15px rgba(159, 201, 255, 0.8);
+  border-color: #9fc9ff;
+} */
+
+/* modal------------------------------------------------------------------------- */
+
+/* Overlay with blur and neon glow */
+
+.overlayModal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 25, 0.8);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal box */
+
+.modal {
+    background: linear-gradient(135deg, #0a0a1a, #1a1a2f);
+    border: 2px solid #00f7ff;
+    border-radius: 16px;
+    padding: 2rem;
+    margin: 10px;
+    width: 400px;
+    max-width: 90%;
+    color: #e0e0ff;
+    box-shadow: 0 0 30px #00f7ff, 0 0 60px rgba(0, 247, 255, 0.2);
+    position: relative;
+    transform: scale(0.9);
+    animation: popUp 0.3s forwards;
+    font-family: "Kensmark-03-Bold", sans-serif;
+}
+
+/* Close button */
+
+.closeBtn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    color: #ff3cac;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.closeBtn:hover {
+    transform: rotate(90deg) scale(1.2);
+    color: #ff00ff;
+}
+
+/* Title */
+
+.modal h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff, 0 0 20px #00f7ff;
+    letter-spacing: 2px;
+}
+
+/* Input fields */
+
+.input {
+    width: 90%;
+    padding: 12px;
+    margin: 0.7rem 0;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: #12122a;
+    color: #e0e0ff;
+    font-size: 0.95rem;
+    border: 1px solid #333;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input:focus {
+    border-color: #00f7ff;
+    box-shadow: 0 0 10px #00f7ff;
+}
+
+/* Submit button */
+
+.submitBtn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #00f7ff, #ff3cac, #784ba0);
+    background-size: 300% 300%;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    letter-spacing: 1px;
+    transition: transform 0.2s ease;
+    animation: gradientShift 5s infinite linear;
+}
+
+.submitBtn:hover {
+    transform: translateY(-2px) scale(1.02);
+}
+
+/* Status message */
+
+.status {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #00f7ff;
+    text-shadow: 0 0 10px rgba(0, 247, 255, 0.6);
+}
+
+/* --- Animations --- */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        backdrop-filter: blur(0px);
+    }
+    to {
+        opacity: 1;
+        backdrop-filter: blur(8px);
+    }
+}
+
+@keyframes popUp {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0px);
+    }
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* contact------------------------------------------------- */
+
+.contact {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid #6c36e2;
+    padding: 1rem 2rem;
+    margin-bottom: 4rem;
+    width: 80vw;
+    gap: 1rem;
+    justify-content: space-evenly;
+    background-color: #6c36e26b;
+    box-shadow: 0 0 20px #6c36e2;
+    overflow: hidden;
+}
+
+.contact span {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* centers horizontally */
+    text-align: center;
+    /* centers text lines */
+}
+
+.contact a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+.contact::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 150%;
+    height: 100%;
+    background: linear-gradient(120deg, rgba(255, 255, 255, 0) 30%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 70%);
+    animation: shine 3s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+    transform: skewX(-20deg);
+}
+
+@keyframes shine {
+    0% {
+        left: -75%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+
+/* Mobile carousel -> wrapped row */
+
+.mobileCarouselRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    align-items: stretch;
+    padding: 8px 0;
+}
+
+.mobileCarouselItem {
+    width: calc(33.333% - 16px);
+    min-width: 180px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mobileCarouselHeading {
+    /* font-size: 1rem; */
+    margin: 0;
+    font-weight: 600;
+    font-family: "Kensmark-03-Bold", sans-serif;
+    @media (max-width: 700px) {
+        translate: 0 3rem;
+    }
+    @media (max-width: 424px) {
+        translate: 0 4.5rem;
+    }
+}
+
+.mobileCarouselImg {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+/* Responsive: two columns on small screens, single column on very small */
+
+@media (max-width: 700px) {
+    .mobileCarouselItem {
+        width: calc(50% - 12px);
+    }
+}
+
+@media (max-width: 420px) {
+    .mobileCarouselItem {
+        width: 100%;
+    }
+}

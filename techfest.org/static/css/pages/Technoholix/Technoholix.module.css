@@ -1,0 +1,124 @@
+.fullScreen {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.introContainer {
+    height: 200vh;
+}
+
+.introSticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.introText {
+    font-size: clamp(2rem, 8vw, 4rem);
+    font-weight: 800;
+}
+
+.zoomContainer {
+    height: 200vh;
+    z-index: 5;
+}
+
+.zoomSticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.zoomVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.galleryContainer {
+    height: 600vh;
+    position: relative;
+    z-index: 10;
+}
+
+.gallerySticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.bgWrapper {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.galleryBackground {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.3) blur(10px);
+    position: absolute;
+}
+
+.galleryContent {
+    position: relative;
+    z-index: 20;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mediaWrapper {
+    position: relative;
+    height: 450px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.centerImage {
+    position: absolute;
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+.textWrapper {
+    position: relative;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.galleryText {
+    position: absolute;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    color: #fff;
+    padding: 10px 40px;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .mediaWrapper {
+        height: 320px;
+    }
+    .galleryText {
+        font-size: 2.2rem;
+    }
+}

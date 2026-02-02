@@ -1,0 +1,45 @@
+var _path, _defs;
+const _excluded = ["title", "titleId"];
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+import * as React from "react";
+function SvgIftCard(_ref, svgRef) {
+  let {
+      title,
+      titleId
+    } = _ref,
+    props = _objectWithoutProperties(_ref, _excluded);
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    width: 250,
+    height: 325,
+    viewBox: "0 0 250 325",
+    fill: "none",
+    xmlns: "http://www.w3.org/2000/svg",
+    ref: svgRef,
+    "aria-labelledby": titleId
+  }, props), title ? /*#__PURE__*/React.createElement("title", {
+    id: titleId
+  }, title) : null, _path || (_path = /*#__PURE__*/React.createElement("path", {
+    d: "M13.584 182.468L13.5284 182.345L0.623047 153.954V29.3447L28.7764 0.623047H235.497L249.377 29.2324V113.536L235.415 129.778L235.263 129.953V298.636L198.825 323.973H73.4912V306.184L73.2979 306L59.6172 292.994L59.4366 292.822H27.6661L13.584 279.114V182.468Z",
+    fill: "url(#paint0_linear_5277_107)",
+    stroke: "white",
+    strokeWidth: 1.24605
+  })), _defs || (_defs = /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("linearGradient", {
+    id: "paint0_linear_5277_107",
+    x1: 125,
+    y1: 8.64105e-7,
+    x2: 125,
+    y2: 324.596,
+    gradientUnits: "userSpaceOnUse"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: 0.0961538,
+    stopColor: "#7C6408"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: 1,
+    stopColor: "#231101"
+  })))));
+}
+const ForwardRef = /*#__PURE__*/React.forwardRef(SvgIftCard);
+export default __webpack_public_path__ + "static/media/iftCard.f862d8c68aa2cc1bcb02f8f1ac8c8cd2.svg";
+export { ForwardRef as ReactComponent };

@@ -1,0 +1,251 @@
+.cont {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    top: 9rem;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    @media (max-width: 1024px) {
+        top: 10rem;
+        min-height: 92vh;
+    }
+    @media (max-width: 768px) {
+        top: 7rem;
+        min-height: 80vh;
+    }
+    @media (max-width: 480px) {
+        top: 3rem;
+        min-height: 70vh;
+    }
+}
+
+.wrapper {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    padding: 2rem 0 0 0;
+    color: #FFFFFF;
+    /* min-height: 65vh; */
+}
+
+.rightPanel {
+    width: 65vw;
+    height: 100px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Shutter animation container */
+
+.customBoxWrapper {
+    position: relative;
+    height: 400px;
+    width: 100%;
+    /* overflow: hidden; */
+}
+
+/* Shutter panels */
+
+.leftShutter,
+.rightShutter {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+    transition: transform 0.5s ease-in-out;
+}
+
+.leftShutter {
+    left: 0;
+    transform: translateX(0%);
+}
+
+.rightShutter {
+    right: 0;
+    transform: translateX(0%);
+}
+
+.customBox {
+    position: relative;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.2);
+    border: 2px solid #F4030F;
+    box-shadow: 0 0 15px #F4030F;
+    height: 300px;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    scrollbar-width: none;
+    clip-path: polygon( 25px 0%, 100% 0%, 100% calc(88% - 12px), calc(100% - 45px) 100%, 0.6% 100%, 0% calc(13% - 12px));
+    opacity: 1;
+    @media (max-width: 768px) {
+        height: 250px;
+    }
+}
+
+.content {
+    white-space: pre-wrap;
+    font-size: 30px;
+    opacity: 1;
+    transition: opacity 0.2s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    @media (max-width: 768px) {
+        font-size: 20px;
+    }
+    @media (max-width: 480px) {
+        font-size: 18px;
+    }
+}
+
+.contactsContainer {
+    padding: 0rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid #ff1e1e;
+    /* Bright red border */
+    padding: 1rem 2rem;
+    margin-bottom: 6rem;
+    margin-top: 4rem;
+    width: 80vw;
+    gap: 1rem;
+    justify-content: space-evenly;
+    background-color: rgba(255, 30, 30, 0.25);
+    /* translucent red background */
+    box-shadow: 0 0 20px #ff1e1e;
+    /* red glow */
+    overflow: hidden;
+    border-radius: 10px;
+    /* smoother look */
+}
+
+.contact span {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.contact a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+    color: #ff8080;
+    /* lighter red on hover */
+}
+
+.contact::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 150%;
+    height: 100%;
+    background: linear-gradient( 120deg, rgba(255, 255, 255, 0) 30%, rgba(255, 255, 255, 0.4) 50%, rgba(255, 255, 255, 0) 70%);
+    animation: shine 3s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+    transform: skewX(-20deg);
+}
+
+@keyframes shine {
+    0% {
+        left: -75%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+
+.partners {
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: end;
+    gap: 2rem;
+}
+
+.partnerItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.partnerimg {
+    width: 300px;
+    height: auto;
+}
+
+.partnerText {
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    /* adjust to match your theme */
+    /* text-transform: uppercase; */
+    letter-spacing: 0.5px;
+}
+
+.deadlineText {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ff4040;
+    text-shadow: 0 0 10px rgba(255, 50, 50, 0.7);
+    margin-bottom: 2rem;
+    text-align: center;
+    z-index: 3;
+}
+
+.deadlineText span {
+    color: #fff;
+    font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+    .deadlineText {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .deadlineText {
+        font-size: 1.3rem;
+        margin-bottom: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .deadlineText {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+}

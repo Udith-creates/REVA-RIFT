@@ -1,0 +1,114 @@
+.starBg {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #f5eded;
+    margin-top: 4px;
+    z-index: 100;
+}
+
+.logoTitle {
+    color: #cfcfcf;
+    font-size: 2rem;
+    font-weight: 500;
+    margin-top: 6px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.sectionTitle {
+    color: white;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 12px;
+    text-align: center;
+    z-index: 11;
+    letter-spacing: 2px;
+}
+
+.content>.card {
+    width: 100%;
+    align-items: center;
+    padding: 2px 0;
+    margin: 0;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    column-gap: 200px;
+    margin: 2px 0;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* margin: 0;  */
+    margin-top: 40px;
+}
+
+.card>.row {
+    margin-top: 2px;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+    /* filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.4)); */
+}
+
+.logoMMC {
+    width: 500px;
+    height: auto;
+    /* filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.4)); */
+}
+
+.label {
+    color: white;
+    font-size: 2rem;
+    margin-top: 8px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .logo {
+        width: 150px;
+    }
+    .logoMMC {
+        width: 320px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logoMMC {
+        width: 240px;
+    }
+    .logo {
+        width: 100px;
+    }
+    .label {
+        font-size: 1.2rem;
+    }
+}

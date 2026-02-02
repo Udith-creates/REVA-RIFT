@@ -1,0 +1,105 @@
+.mobileMenuContainer {
+    position: fixed;
+    /* 👈 takes it out of normal flow */
+    top: 2rem;
+    left: 1rem;
+    z-index: 2000;
+    /* above overlay and navbar */
+}
+
+/* Hamburger / Cross icon */
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    background: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.one {
+    width: 20px;
+}
+
+.two {
+    width: 15px;
+}
+
+.three {
+    width: 10px;
+}
+
+/* Hamburger → Cross */
+
+.hamburger.open .one {
+    width: 20px;
+    transform: rotate(45deg) translate(5px, 6px);
+}
+
+.hamburger.open .two {
+    opacity: 0;
+    transform: translateX(-10px);
+}
+
+.hamburger.open .three {
+    width: 20px;
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Fullscreen overlay */
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    z-index: 1500;
+}
+
+.overlay.show {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* Menu options */
+
+.menuOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.menuOptions button {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s;
+}
+
+.menuOptions button:hover {
+    color: #00bfff;
+    transform: scale(1.05);
+}

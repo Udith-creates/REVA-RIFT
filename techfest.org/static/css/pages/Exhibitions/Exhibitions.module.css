@@ -1,0 +1,356 @@
+.exhiWrapper {
+    position: relative;
+    overflow: hidden;
+    background-color: #080012;
+    background-image: url("https://www.transparenttextures.com/patterns/binding-dark.png");
+    color: white;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.heroText {
+    position: absolute;
+    text-align: left;
+    font-size: 22px;
+    top: 70vh;
+    left: 10vw;
+    @media (max-width: 480px) {
+        font-size: 14px;
+    }
+}
+
+.parallaxBg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150vh;
+    /* Slightly larger for better parallax range */
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+    background-color: #080012;
+    background-image: url("https://www.transparenttextures.com/patterns/binding-dark.png");
+    color: white;
+    filter: blur(1.5px);
+}
+
+.parallaxBg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    /* optional for subtle effect */
+    filter: blur(1.5px);
+    /* adjust px for more/less blur */
+    transform: scale(1);
+    /* slight scale so edges of blur don’t show */
+}
+
+.exhiContainer {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    min-height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 5rem;
+    background-color: transparent;
+}
+
+.heading {
+    position: fixed;
+    top: 40vh;
+    left: 10vw;
+    /* transform: translateX(-50%); */
+    font-size: 3rem;
+    font-weight: bold;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 1;
+    pointer-events: none;
+    @media (max-width: 1024px) {
+        font-size: 2.5rem;
+    }
+    @media (max-width: 480px) {
+        font-size: 2rem;
+        top: 10vh;
+    }
+}
+
+.busForm {
+    position: absolute;
+    right: 10vw;
+    top: 50vh;
+    @media (max-width: 480px) {
+        top: 30vh;
+    }
+}
+
+.subHeading {
+    font-size: 2.5rem;
+}
+
+.cardsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 6rem 5rem 2rem 5rem;
+    gap: 3rem;
+}
+
+.card {
+    position: relative;
+    width: 250px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.frame {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.botWrapper {
+    position: absolute;
+    top: 20px;
+    left: 31px;
+    width: 180px;
+    height: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+.bot {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* Rectangle & Name */
+
+.rectangleWrapper {
+    position: absolute;
+    bottom: 10px;
+    left: 32px;
+    /* transform: translateX(-50%); */
+    width: 180px;
+    text-align: center;
+    z-index: 3;
+    transition: bottom 0.4s ease;
+}
+
+.rectangle {
+    width: 100%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    z-index: 5;
+}
+
+.botName {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    font-family: "Kensmark-03-Bold", sans-serif;
+    z-index: 6;
+}
+
+/* Description (hidden initially, fades in on hover) */
+
+.description {
+    position: absolute;
+    bottom: 40px;
+    left: 120px;
+    transform: translateX(-50%);
+    width: 70%;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    text-align: center;
+    color: #fff;
+    background: #1E1347;
+    /* purple bg */
+    padding: 5px 4px 0 4px;
+    z-index: 2;
+    opacity: 0;
+    /* hidden by default */
+    transition: opacity 0.4s ease;
+}
+
+/* Hover Effects */
+
+.card:hover .description {
+    opacity: 1;
+    /* fade in */
+}
+
+/* Hover Effects */
+
+.card:hover .rectangleWrapper {
+    bottom: 85px;
+    /* slides up */
+}
+
+.projector {
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    mix-blend-mode: screen;
+    isolation: isolate;
+}
+
+.mapContainer {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.projector {
+    position: absolute;
+    z-index: 5;
+    @media (max-width: 1000px) {
+        opacity: 0;
+    }
+}
+
+.proj {
+    mix-blend-mode: overlay;
+}
+
+.map {
+    position: relative;
+    z-index: 10;
+    mix-blend-mode: lighten;
+}
+
+/* contact------------------------------------------------- */
+
+.contact {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid #6c36e2;
+    padding: 1rem 2rem;
+    margin-bottom: 4rem;
+    width: 80vw;
+    gap: 1rem;
+    justify-content: space-evenly;
+    background-color: #6c36e26b;
+    box-shadow: 0 0 20px #6c36e2;
+    overflow: hidden;
+}
+
+.contact span {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* centers horizontally */
+    text-align: center;
+    /* centers text lines */
+}
+
+.contact a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+.contact::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 150%;
+    height: 100%;
+    background: linear-gradient( 120deg, rgba(255, 255, 255, 0) 30%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 70%);
+    animation: shine 3s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+    transform: skewX(-20deg);
+}
+
+@keyframes shine {
+    0% {
+        left: -75%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+    .contact {
+        padding: 1rem;
+        margin-bottom: 4rem;
+    }
+    .mesh img {
+        position: absolute;
+        top: 50%;
+        /* vertical alignment */
+        left: 0;
+        width: 60px;
+        /* adjust bot size */
+        transform: translateY(-50%) rotate(0deg);
+        animation: botPath 2s linear infinite;
+    }
+    @keyframes botPath {
+        0% {
+            transform: translateX(0vw) translateY(-125%) rotate(0deg);
+            /* starting */
+        }
+        40% {
+            transform: translateX(40vw) translateY(-125%) rotate(0deg);
+            /* move straight to 40vw */
+        }
+        45% {
+            transform: translateX(40vw) translateY(-125%) rotate(45deg);
+            /* instant 30° turn right */
+        }
+        65% {
+            transform: translateX(60vw) translateY(25%) rotate(45deg);
+            /* move 20vw with turn */
+        }
+        70% {
+            transform: translateX(60vw) translateY(25%) rotate(0deg);
+            /* back to straight (30° left relative) */
+        }
+        100% {
+            transform: translateX(100vw) translateY(25%) rotate(0deg);
+            /* finish */
+        }
+    }
+}

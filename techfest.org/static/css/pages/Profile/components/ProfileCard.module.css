@@ -1,0 +1,305 @@
+/* Regular card */
+
+.card {
+    /* width: 280px; */
+    background: linear-gradient(145deg, #0f172a, #020617);
+    border: 1px solid #1e293b;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    color: #e5e7eb;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    /* 0 0 10px rgba(56, 189, 248, 0.5) inset; */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* VIP card with golden highlight */
+
+.vipCard {
+    /* width: 280px; */
+    background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
+    border: 1px solid #d4af37;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    color: #facc15;
+    /* gold text */
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 15px rgba(212, 175, 55, 0.6) inset;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Shiny gradient overlay animation for both types */
+
+.card::before,
+.vipCard::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(120deg, rgba(56, 189, 248, 0.2), rgba(236, 72, 153, 0.2), rgba(34, 197, 94, 0.2));
+    transform: rotate(25deg);
+    animation: shine 3s infinite linear;
+    pointer-events: none;
+}
+
+@keyframes shine {
+    0% {
+        transform: rotate(25deg) translateX(-100%);
+    }
+    100% {
+        transform: rotate(25deg) translateX(100%);
+    }
+}
+
+.card:hover,
+.vipCard:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.9);
+    /* 0 0 20px rgba(56, 189, 248, 0.7) inset; */
+}
+
+/* Avatar */
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #38bdf8;
+    margin-bottom: -12px;
+    box-shadow: 0 0 8px #38bdf8, 0 0 12px rgba(56, 189, 248, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.vipAvatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #facc15;
+    margin-bottom: -12px;
+    box-shadow: 0 0 8px #facc15, 0 0 12px rgba(212, 175, 55, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.avatar:hover,
+.vipAvatar:hover {
+    transform: scale(1.1);
+}
+
+/* Name & ID */
+
+.name {
+    font-size: 22px;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 6px;
+}
+
+.vipName {
+    font-size: 22px;
+    font-weight: 700;
+    color: #facc15;
+    /* gold */
+    margin-bottom: 6px;
+}
+
+.tfid {
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.vipTFID {
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #facc15;
+    /* gold */
+    margin-bottom: 10px;
+}
+
+/* Info badges */
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    font-size: 16px;
+    color: #94a3b8;
+    margin-bottom: 14px;
+}
+
+.info span {
+    display: inline-block;
+    background: rgba(30, 41, 59, 0.3);
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+.vipBadge {
+    /* display: inline-block; */
+    margin-bottom: 8px;
+    padding: 4px 10px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #1f1300;
+    background: linear-gradient(135deg, #f5c542, #facc15);
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(245, 197, 66, 0.45);
+}
+
+.instruction {
+    margin-top: 14px;
+    padding: 14px 16px;
+    /* background: #fff7e6; */
+    border-left: 4px solid #f5c542;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #e60404;
+    text-align: start;
+}
+
+.instruction ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.instruction li {
+    margin-bottom: 6px;
+    line-height: 1.45;
+}
+
+.instruction li:last-child {
+    margin-bottom: 0;
+}
+
+/* Download button */
+
+.downloadBtn {
+    margin-top: 12px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0f172a;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.downloadBtn:hover {
+    background: #0ea5e9;
+    color: #ffffff;
+    box-shadow: 0 0 15px #38bdf8, 0 0 20px rgba(56, 189, 248, 0.5);
+}
+
+@media (max-width: 400px) {
+    .card,
+    .vipCard {
+        width: 90%;
+    }
+    .info {
+        font-size: 12px;
+    }
+}
+
+.qrBox {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 12px;
+    margin: 0 auto;
+    width: fit-content;
+    border: 1px solid #1e293b;
+}
+
+.addMoreDays {
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #020617, #0f172a);
+    border: 1px solid #1e293b;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* subtle animated shine */
+
+.addMoreDays::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient( 120deg, rgba(56, 189, 248, 0.12), rgba(236, 72, 153, 0.12), rgba(34, 197, 94, 0.12));
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.addTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #e5e7eb;
+    margin-bottom: 4px;
+}
+
+.addSubtitle {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 18px;
+}
+
+.dayOptions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 14px;
+}
+
+.addDayBtn {
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #020617, #020617);
+    border: 1px solid #334155;
+    color: #38bdf8;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* hover glow */
+
+.addDayBtn:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(145deg, #020617, #020617);
+    border-color: #38bdf8;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.6), inset 0 0 10px rgba(56, 189, 248, 0.15);
+    color: #e0f2fe;
+}
+
+/* click */
+
+.addDayBtn:active {
+    transform: scale(0.97);
+}
+
+@media (max-width: 400px) {
+    .addMoreDays {
+        padding: 16px;
+    }
+    .addTitle {
+        font-size: 16px;
+    }
+    .addSubtitle {
+        font-size: 13px;
+    }
+}

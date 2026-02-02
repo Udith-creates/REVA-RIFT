@@ -1,0 +1,32 @@
+var _path;
+const _excluded = ["title", "titleId"];
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+import * as React from "react";
+function SvgLogout(_ref, svgRef) {
+  let {
+      title,
+      titleId
+    } = _ref,
+    props = _objectWithoutProperties(_ref, _excluded);
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    width: 36,
+    height: 36,
+    viewBox: "0 0 36 36",
+    fill: "none",
+    xmlns: "http://www.w3.org/2000/svg",
+    ref: svgRef,
+    "aria-labelledby": titleId
+  }, props), title ? /*#__PURE__*/React.createElement("title", {
+    id: titleId
+  }, title) : null, _path || (_path = /*#__PURE__*/React.createElement("path", {
+    fillRule: "evenodd",
+    clipRule: "evenodd",
+    d: "M21.2325 1.87571V3.75135H16.9324C12.1369 3.75135 12.0412 3.76006 11.3011 4.26616C10.8271 4.59028 10.5685 4.9088 10.281 5.5225C10.074 5.96441 10.0717 5.98743 10.0477 7.93317L10.0233 9.89765H11.5837H13.144V8.38053V6.8634H17.1883H21.2325V17.9807C21.2325 26.8018 21.2526 29.106 21.3298 29.137C21.3833 29.1585 22.2494 29.5086 23.2547 29.9151C24.2599 30.3216 26.2723 31.1336 27.7267 31.7195C29.1811 32.3055 30.4042 32.8168 30.4449 32.8559C30.4895 32.8987 27.0679 32.9268 21.8314 32.9268H13.144V31.3708V29.8148H11.5827H10.0215L10.0467 31.8201L10.0719 33.8255L10.3266 34.3426C10.642 34.9832 11.2568 35.5676 11.8804 35.8194L12.3274 36H23.0213C33.3485 36 33.7286 35.9949 34.1042 35.8519C34.9448 35.5316 35.5476 34.9343 35.8522 34.12C36.0107 33.6964 36.0112 33.6338 35.9911 19.7538L35.9708 5.81308L35.7861 5.44119C35.5305 4.92638 35.0078 4.36715 34.559 4.12837C34.3517 4.01805 33.7095 3.78464 33.132 3.60967C32.5545 3.43469 29.7372 2.57507 26.8712 1.69934C24.0052 0.823527 21.5641 0.0829353 21.4464 0.0535264L21.2325 0V1.87571ZM3.48025 16.4138L0.000162298 19.8957L3.49961 23.3958L6.99914 26.8958L8.08806 25.8086L9.17706 24.7214L8.96341 24.5146C8.84589 24.4009 8.0148 23.6883 7.11651 22.9311C6.21821 22.1738 5.47158 21.5223 5.45735 21.4833C5.44179 21.4408 7.82799 21.4122 11.3876 21.4122H17.3438V19.8562V18.3002H11.6476H5.95129L7.56456 16.685L9.17791 15.0697L8.10728 14.0008C7.51845 13.413 7.01953 12.9319 6.99853 12.9319C6.97753 12.9319 5.39427 14.4987 3.48025 16.4138Z",
+    fill: "white"
+  })));
+}
+const ForwardRef = /*#__PURE__*/React.forwardRef(SvgLogout);
+export default __webpack_public_path__ + "static/media/logout.5bd156684146edb3b0e5064413cd7c67.svg";
+export { ForwardRef as ReactComponent };

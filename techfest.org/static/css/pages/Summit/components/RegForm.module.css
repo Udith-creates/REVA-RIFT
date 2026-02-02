@@ -1,0 +1,209 @@
+.summitRegisterContainer {
+    width: 1155.75px;
+    /* width: 120%;  */
+    /* max-width: 1155.75px;  */
+    margin: 60px auto;
+    padding: 50px 80px;
+    border: 2px solid #8a2be2;
+    border-radius: 12px;
+    background: rgba(10, 0, 30, 0.9);
+    box-shadow: 0 0 25px #5a1efc, inset 0 0 15px #2e0080;
+    color: #ffffff;
+    text-align: center;
+    position: relative;
+    transition: all 0.4s ease;
+    /* clip-path: polygon(
+    0 0, calc(100% - 6px) 0,
+    100% 0px, 100% calc(100% - 6px),
+    calc(100% - 20px) 100%, 20px 100%,
+    0 calc(100% - 6px), 0 6px
+  ); */
+}
+
+.registerTitle {
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-size: 2rem;
+    color: #ffffff;
+    text-shadow: 0 0 8px #caa8ff;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+.registerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.inputRow {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    flex-wrap: wrap;
+}
+
+.inputRow label {
+    width: 120px;
+    text-align: right;
+    margin-right: 20px;
+    font-size: 1.3rem;
+}
+
+.inputBox {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.inputBox input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 3px;
+    color: #fff;
+    font-size: 0.9rem;
+    outline: none;
+    transition: 0.3s;
+    clip-path: polygon( 0 0, calc(100% - 6px) 0, 100% 0px, 100% calc(100% - 6px), calc(100% - 15px) 100%, 15px 100%, 0 calc(100% - 6px), 0 6px);
+    background: rgba(34, 2, 66, 0.7);
+    filter: drop-shadow( 3px 3px 6px rgba(90, 0, 252, 0.9));
+}
+
+.btnRegister,
+.btnPay {
+    width: 80%;
+    margin-left: 10%;
+    background-position: center;
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding: 12px 0;
+    margin-top: 20px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-color: #5a1efc;
+    background: rgba(34, 2, 66, 0.7);
+    /* filter: drop-shadow(3px 3px 6px rgba(90, 0, 252, 0.9));  */
+}
+
+/* replace with your button image paths */
+
+/* .btnRegister {
+  background-image: url("../assets/btn.svg");
+} */
+
+/* .btnPay {
+  background-image: url("../assets/btn.svg");
+} */
+
+/* .btnRegister:hover,
+.btnPay:hover {
+  filter: brightness(1.2) drop-shadow(0 0 10px #a56eff);
+} */
+
+/* border glow */
+
+.summitRegisterContainer::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border-radius: 12px;
+    border: 2px solid #7a42ff;
+    opacity: 0.4;
+    filter: blur(8px);
+    pointer-events: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* @media (max-width: 768px) {
+  .summitRegisterContainer {
+    width: 305px;
+    padding: 25px 18px;
+  }
+
+  .registerTitle {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+
+  .inputRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .inputRow label {
+    width: auto;
+    text-align: left;
+    margin-right: 0;
+    font-size: 0.85rem;
+  }
+
+  .btnRegister,
+  .btnPay {
+    width: 100%;
+    margin-top: 14px;
+  }
+}
+  */
+
+@media (max-width: 992px) {
+    .summitRegisterContainer {
+        padding: 40px 50px;
+    }
+    .inputRow label {
+        width: 120px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .summitRegisterContainer {
+        width: 92%;
+        padding: 25px 18px;
+    }
+    .registerTitle {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+    .inputRow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+    .inputRow label {
+        width: auto;
+        text-align: left;
+        margin-right: 0;
+        font-size: 0.85rem;
+    }
+    .btnRegister,
+    .btnPay {
+        width: 80%;
+        margin-top: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .summitRegisterContainer {
+        padding: 20px 14px;
+    }
+    .registerTitle {
+        font-size: 1.1rem;
+    }
+    .inputBox input {
+        font-size: 0.8rem;
+        padding: 6px 8px;
+    }
+    .btnRegister,
+    .btnPay {
+        font-size: 0.6rem;
+        padding: 10px;
+    }
+}

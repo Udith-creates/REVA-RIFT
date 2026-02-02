@@ -1,0 +1,216 @@
+.scrollingWrapper {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    bottom: -25vh;
+}
+
+/* Pseudo-element for background with blur */
+
+.scrollingWrapper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("./assets/landingBg1.jpg");
+    /* fallback if you want */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(2px);
+    /* adjust blur */
+    transform: scale(1.05);
+    /* prevents background edges from showing */
+    z-index: 0;
+}
+
+/* Shared building scrolling logic */
+
+.buildings {
+    position: absolute;
+    display: flex;
+    width: 4000px;
+    /* 2 × 2000px image width */
+    height: auto;
+}
+
+.buildings::before,
+.buildings::after {
+    content: "";
+    display: block;
+    width: 2000px;
+    /* fixed width */
+    height: 100%;
+    /* inherit container height */
+    background-image: inherit;
+    background-repeat: no-repeat;
+    background-size: 2000px 100%;
+    /* lock size, no stretching */
+}
+
+/* Back buildings */
+
+.buildingsBack {
+    bottom: 265px;
+    height: 400px;
+    /* lock height in px */
+    animation: scrollBack 100s linear infinite;
+    z-index: 0;
+    filter: blur(1.5px);
+}
+
+/* Front buildings */
+
+.buildingsFront {
+    bottom: 265px;
+    height: 350px;
+    animation: scrollFront 20s linear infinite;
+    z-index: 3;
+}
+
+/* Shadow */
+
+.shadowTrack {
+    bottom: 10px;
+    height: 300px;
+    animation: scrollShadow 3s linear infinite;
+    z-index: 6;
+    filter: blur(1px);
+}
+
+.path {
+    position: absolute;
+    background-color: #b0b0b0;
+    width: 100vw;
+    height: 100px;
+    bottom: 170px;
+    opacity: 0.6;
+    z-index: 4;
+    /* Blur */
+    filter: blur(8px);
+    /* adjust strength */
+    /* Box shadow only on top side */
+    box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Animations (exact -2000px shift per loop) */
+
+@keyframes scrollBack {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-2000px);
+    }
+}
+
+@keyframes scrollFront {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-2000px);
+    }
+}
+
+@keyframes scrollShadow {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-2000px);
+    }
+}
+
+/* Blimp animation */
+
+.blimp {
+    position: absolute;
+    top: 4vh;
+    right: -20%;
+    width: 120px;
+    height: auto;
+    animation: blimpFly 50s linear infinite;
+    z-index: 3;
+}
+
+.blimp img {
+    width: 100%;
+    height: auto;
+}
+
+@keyframes blimpFly {
+    0% {
+        transform: translate(0, 0) scale(1);
+        right: -20%;
+    }
+    50% {
+        transform: translate(-50vw, 50px) scale(1.15);
+    }
+    100% {
+        transform: translate(-120vw, 100px) scale(1.3);
+    }
+}
+
+.udanKhatola {
+    position: absolute;
+    bottom: 300px;
+    left: -20%;
+    width: 40px;
+    height: auto;
+    animation: udanKhatolaFly 35s linear infinite;
+    z-index: 2;
+}
+
+.udanKhatola img {
+    width: 100%;
+    height: auto;
+}
+
+@keyframes udanKhatolaFly {
+    0% {
+        transform: translate(0, 0) scale(1);
+        left: -20%;
+    }
+    50% {
+        transform: translate(50vw, -100px) scale(1.5);
+    }
+    100% {
+        transform: translate(120vw, -200px) scale(2);
+    }
+}
+
+.car {
+    position: absolute;
+    bottom: 200px;
+    left: 10%;
+    width: 250px;
+    height: auto;
+    z-index: 5;
+    filter: blur(0.75px);
+}
+
+.car img {
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 700px) {
+    /* Front buildings */
+    .buildingsFront {
+        bottom: 80px;
+        height: 550px;
+        animation: scrollFront 30s linear infinite;
+    }
+    /* Shadow */
+    .shadowTrack {
+        bottom: -10px;
+        height: 300px;
+        animation: scrollShadow 5s linear infinite;
+    }
+    .car {
+        left: 5%;
+        width: 200px;
+        height: auto;
+        z-index: 5;
+    }
+}

@@ -1,0 +1,456 @@
+.stores_cont {
+    /* height: 100%; */
+    min-height: 100vh;
+    opacity: 1rem;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-image:  */
+    /* linear-gradient(
+      60deg,
+      rgba(218, 209, 209, 0.03),
+      rgba(0, 0, 0, 0.9)
+    ), */
+    /* url("./assets/vr_bgi.jpeg"); */
+    /* background: linear-gradient(
+    135deg,
+    rgba(29, 13, 49, 1) 0%,
+    rgba(58, 0, 88, 0.9) 40%,
+    rgba(219, 63, 188, 0.8) 100%
+  ); */
+    /* background: radial-gradient(
+      circle at 20% 30%,
+      rgba(219, 63, 188, 0.2),
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(92, 0, 153, 0.25),
+      transparent 60%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(10, 10, 25, 1) 0%,
+      rgba(25, 0, 50, 1) 40%,
+      rgba(60, 0, 90, 1) 100%
+    ); */
+    /* background: radial-gradient(
+      circle at 20% 30%,
+      rgba(219, 63, 188, 0.2),
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(110, 45, 255, 0.15),
+      transparent 60%
+    ),
+    linear-gradient(135deg, #0a0016 0%, #1b0033 50%, #2e0055 100%); */
+    background: radial-gradient( circle at 20% 30%, rgba(219, 63, 188, 0.25), transparent 60%), radial-gradient( circle at 80% 70%, rgba(110, 45, 255, 0.2), transparent 60%), linear-gradient(135deg, #0a0016 0%, #1b0033 50%, #2e0055 100%);
+    background-attachment: fixed;
+    background-size: 200% 200%;
+    animation: bgDrift 30s ease-in-out infinite;
+    background-color: rgb(218, 169, 201);
+    background-attachment: fixed;
+    opacity: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    perspective: 1200px;
+    /* overflow: hiden; */
+    align-items: flex-start;
+    padding-bottom: 20vh;
+    padding-top: 20vh;
+    /* background-attachment: fixed; */
+}
+
+/* .............. */
+
+.stores_cont::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient( 0deg, rgba(255, 255, 255, 0.05) 0px, rgba(255, 255, 255, 0.05) 1px, transparent 1px, transparent 40px), repeating-linear-gradient( 90deg, rgba(255, 255, 255, 0.05) 0px, rgba(255, 255, 255, 0.05) 1px, transparent 1px, transparent 40px), radial-gradient( circle at 50% 50%, rgba(219, 63, 188, 0.25), transparent 40%);
+    mix-blend-mode: screen;
+    opacity: 0.6;
+    animation: gridDrift 40s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.stores_cont::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient( 120deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.0) 40%, rgba(255, 255, 255, 0.08) 100%);
+    background-size: 300% 300%;
+    animation: shimmer 10s ease-in-out infinite;
+    mix-blend-mode: overlay;
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: 2;
+}
+
+@keyframes bgDrift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes gridDrift {
+    0% {
+        background-position: 0 0, 0 0, center;
+    }
+    100% {
+        background-position: 400px 400px, 400px 400px, center;
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ................. */
+
+.title {
+    position: absolute;
+    /* top: 10%; */
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    z-index: 5;
+    color: white;
+    border: none;
+    /* padding: 10px 20px; */
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.glass_card {
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.67);
+    height: 50vh;
+    width: 25vw;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    position: relative;
+    /* top: */
+    /* align-items: flex-start;  */
+    /* padding-top: 20vh;  */
+    /* top: 20%; */
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    animation: drop 1s ease-out forwards;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    /* margin: 0 auto; */
+    margin: 2rem;
+    padding: 0 auto;
+    justify-content: center;
+}
+
+@keyframes drop {
+    0% {
+        transform: translateY(-100%) scale(0.3);
+    }
+    100% {
+        transform: translateY(0) scale(1);
+    }
+}
+
+.glass_card:hover {
+    transform: scale(1.05);
+}
+
+.glass_card_top {
+    width: 100%;
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 4px solid;
+    overflow: hidden;
+}
+
+.glass_card_top img {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 4px solid;
+    transition: transform 0.4s ease;
+    cursor: zoom-in;
+}
+
+.glass_card_top img:hover {
+    transform: scale(1.1);
+}
+
+/* Bottom Button Section */
+
+.glass_card_bottom {
+    width: 100%;
+    height: auto;
+    min-height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    padding: 6% 0;
+}
+
+.store_btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2vw;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+.store_btn:hover {
+    background: rgba(255, 255, 255, 0.03);
+    box-shadow: 0 8px 32px 0 rgb(219, 63, 188);
+    transform: translateY(-2px);
+    color: rgb(219, 63, 188);
+    z-index: 5;
+}
+
+/* ................................ */
+
+.overlay_card {
+    position: absolute;
+    bottom: 36%;
+    width: 100%;
+    height: 30%;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4%;
+    background: rgba(255, 255, 255, 0.1);
+    z-index: 2;
+    transform: translateY(20%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1), opacity 0.6s ease;
+    /* cubic-bezier adds a gentle ease-out float */
+}
+
+.glass_card_bottom:hover~.overlay_card {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* .............. */
+
+.overlay_card h3 {
+    font-size: 1.8vw;
+    margin-bottom: 10px;
+}
+
+.title {
+    position: absolute;
+    top: 5%;
+}
+
+.overlay_card p {
+    font-size: 1vw;
+    opacity: 0.9;
+    margin-bottom: 15px;
+}
+
+.overlay_card .store_btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    padding: 10% 10%;
+    font-weight: bold;
+    font-size: 1vw;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.overlay_card .store_btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    color: rgb(219, 63, 188);
+}
+
+/* ................. */
+
+@media (max-width: 1024px) {
+    .stores_cont {
+        flex-direction: column;
+        align-items: center;
+        /* padding-top: 25vh; */
+        gap: 3rem;
+        padding-top: 40vh;
+        /* padding-top: 10vh; */
+        background-attachment: fixed;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .glass_card {
+        width: 45vw;
+        height: auto;
+        min-height: 50vh;
+    }
+    .overlay_card {
+        position: absolute;
+        bottom: 26%;
+    }
+}
+
+@media (max-width: 768px) {
+    .stores_cont {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+        padding-top: 40vh;
+        padding-bottom: 10vh !important;
+        /* gap: 2rem !important ; */
+        background-attachment: fixed;
+        background-position: center top;
+        /* padding-top: 30vh; */
+        padding-bottom: 10vh;
+        background-size: cover;
+        /* background-attachment: fixed; */
+    }
+    .title {
+        /* padding-top: 0.5vh; */
+        position: absolute;
+        top: 5%;
+    }
+    .glass_card {
+        flex-direction: column;
+        width: 70% !important;
+        height: auto !important;
+        min-height: 50vh;
+        /* padding-bottom: 10vh ; */
+    }
+    .glass_card_top {
+        /* padding-top: 1%; */
+        margin-top: 0;
+        height: 35vh;
+    }
+    .store_btn {
+        font-size: 1.5rem;
+        /* padding-top: 5vh; */
+        padding: 10px 20px !important;
+    }
+    .overlay_card {
+        position: absolute;
+        bottom: 27.5%;
+    }
+    .overlay_card h3 {
+        font-size: 1.2rem;
+    }
+    .overlay_card p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .stores_cont {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        padding-top: 10vh !important;
+        padding-bottom: 10vh;
+        gap: 2%;
+        /* min-height: 100vh; */
+        /* width: 100%; */
+        height: 100%;
+        background-size: cover;
+        background-position: center center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        /* padding-top: 50vh; */
+    }
+    .title {
+        position: relative;
+        top: 5%;
+        /* margin-bottom: 3rem; */
+        font-size: 2rem;
+        text-align: center;
+        color: white;
+        z-index: 10;
+    }
+    .glass_card {
+        width: 95vw;
+        height: auto;
+        min-height: 30vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        /* border-radius: 20px; */
+        margin-top: auto;
+        /* backdrop-filter: blur(10px); */
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.67);
+    }
+    .glass_card_top {
+        width: 100%;
+        /* height: 30vh; */
+        overflow: hidden;
+        border-radius: 15px;
+    }
+    .glass_card_top img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+    }
+    .glass_card_top img:hover {
+        transform: scale(1.05);
+    }
+    .glass_card_bottom {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem 0;
+    }
+    .store_btn {
+        font-size: 1.2rem;
+        padding: 10px 22px;
+        font-weight: bold;
+    }
+    .overlay_card {
+        bottom: 22%;
+        height: auto;
+        padding: 1rem;
+    }
+    .overlay_card h3 {
+        font-size: 1.2rem;
+    }
+    .overlay_card p {
+        font-size: 0.9rem;
+    }
+}

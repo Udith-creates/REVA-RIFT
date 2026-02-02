@@ -1,0 +1,1407 @@
+.pageWrapper {
+    position: relative;
+    width: 100vw;
+    /* height: 500vh; */
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+.backgroundLayer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+}
+
+/* NEW Blur Overlay */
+
+.blurOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+    backdrop-filter: blur(2px);
+    background: rgba(0, 0, 0, 0.35);
+    transition: opacity 0.3s ease-out;
+    pointer-events: none;
+}
+
+.logoContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    transition: opacity 0.3s ease-out;
+}
+
+.TFLogo {
+    width: 30vw;
+    margin-bottom: 250px;
+    height: auto;
+}
+
+@media (max-width: 700px) {
+    .TFLogo {
+        width: 80vw;
+    }
+}
+
+.homeRegBtn {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+    align-items: center;
+}
+
+.registerBtn {
+    background: linear-gradient(135deg, #002147, #004a99);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    letter-spacing: 0.4px;
+    transition: all 0.25s ease;
+    box-shadow: 0 6px 16px rgba(0, 33, 71, 0.25);
+    position: absolute;
+    bottom: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@media (max-width: 600px) {
+    .registerBtn {
+        width: 80%;
+        font-size: 13px;
+        bottom: 58%;
+        /* padding: 14px 0; */
+    }
+    .notifications {
+        top: 40%;
+    }
+}
+
+/* ... rest of your existing CSS remains unchanged ... */
+
+.logoContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    transition: opacity 0.3s ease-out;
+}
+
+.TFLogo {
+    width: 30vw;
+    margin-bottom: 350px;
+    height: auto;
+}
+
+.notifications {
+    position: absolute;
+    top: 60%;
+    right: 50%;
+    transform: translateX(50%);
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.notifHeader {
+    padding: 10px 14px;
+    background: #020617;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1597fa;
+    border-bottom: 1px solid #1e293b;
+}
+
+.notifScroller {
+    max-height: 180px;
+    overflow-y: auto;
+    padding: 8px 12px;
+}
+
+/* Infinite smooth scroll feel */
+
+.notifScroller::-webkit-scrollbar {
+    width: 4px;
+}
+
+.notifScroller::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+.notifItem {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #020617;
+    border-left: 3px solid #38bdf8;
+    border-radius: 6px;
+}
+
+.notifItem strong {
+    display: block;
+    font-size: 13px;
+    color: #e5e7eb;
+}
+
+.notifItem p {
+    font-size: 12px;
+    color: #94a3b8;
+    margin: 4px 0 0;
+    line-height: 1.4;
+}
+
+.noNotif {
+    font-size: 12px;
+    color: #64748b;
+    text-align: center;
+    padding: 16px 0;
+}
+
+@media (max-width: 700px) {
+    .TFLogo {
+        width: 80vw;
+    }
+    .notifications {
+        top: 50%;
+        right: 50%;
+        transform: translateX(50%);
+        width: 90%;
+        max-width: none;
+    }
+}
+
+/* Projector + Light */
+
+.projectorWrapper {
+    position: fixed;
+    width: 500px;
+    z-index: 3;
+    transition: top 0.2s linear, left 0.2s linear, right 0.2s linear;
+}
+
+.projectorImg {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+.lightImg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+    opacity: 0;
+    transition: opacity 0.15s ease-in-out;
+    pointer-events: none;
+}
+
+.lightOn {
+    opacity: 1;
+}
+
+@media (max-width: 700px) {
+    .projectorWrapper {
+        width: 300px;
+    }
+}
+
+/* Board with video */
+
+.boardWrapper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    opacity: 0;
+    z-index: 5;
+    text-align: center;
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    pointer-events: none;
+}
+
+.boardVisible {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    pointer-events: auto;
+}
+
+.videoHeading {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.6s ease 0.3s, transform 0.6s ease 0.3s;
+    font-family: "Kensmark-03-Bold", sans-serif;
+    position: relative;
+}
+
+.boardVisible .videoHeading {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timer {
+    position: absolute;
+    top: 5%;
+    right: 6%;
+    @media (max-width: 700px) {
+        top: 65%;
+        right: 50%;
+        transform: translateX(50%);
+    }
+}
+
+.glitch {
+    animation: glitch 0.7s linear both;
+}
+
+.glitch::before,
+.glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    overflow: hidden;
+    clip: rect(0, 900px, 0, 0);
+}
+
+.glitch::before {
+    animation: glitchTop 0.7s infinite;
+    color: #f00;
+}
+
+.glitch::after {
+    animation: glitchBottom 0.7s infinite;
+    color: #0ff;
+}
+
+@keyframes glitch {
+    0% {
+        transform: translate(0);
+    }
+    20% {
+        transform: translate(-2px, 2px);
+    }
+    40% {
+        transform: translate(-2px, -2px);
+    }
+    60% {
+        transform: translate(2px, 2px);
+    }
+    80% {
+        transform: translate(2px, -2px);
+    }
+    100% {
+        transform: translate(0);
+    }
+}
+
+@keyframes glitchTop {
+    0% {
+        clip: rect(0, 900px, 0, 0);
+    }
+    10% {
+        clip: rect(0, 900px, 20px, 0);
+        transform: translate(-3px, -3px);
+    }
+    50% {
+        clip: rect(0, 900px, 10px, 0);
+        transform: translate(3px, 3px);
+    }
+    100% {
+        clip: rect(0, 900px, 0, 0);
+        transform: translate(0);
+    }
+}
+
+@keyframes glitchBottom {
+    0% {
+        clip: rect(0, 900px, 0, 0);
+    }
+    10% {
+        clip: rect(10px, 900px, 30px, 0);
+        transform: translate(3px, 3px);
+    }
+    50% {
+        clip: rect(5px, 900px, 25px, 0);
+        transform: translate(-3px, -3px);
+    }
+    100% {
+        clip: rect(0, 900px, 0, 0);
+        transform: translate(0);
+    }
+}
+
+/* Board and video */
+
+.videoContainer {
+    position: relative;
+    display: inline-block;
+}
+
+.board {
+    width: 600px;
+    height: auto;
+}
+
+.videoFrame {
+    position: absolute;
+    top: 12%;
+    left: 6%;
+    width: 88%;
+    height: 75%;
+    /* border-radius: 12px; */
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+}
+
+@media (max-width: 700px) {
+    .board {
+        width: 90vw;
+    }
+    .videoFrame {
+        top: 14%;
+        left: 11%;
+        width: 78%;
+        height: 65%;
+    }
+}
+
+/* Exit Left Animation */
+
+.exitLeft {
+    transform: translateX(-150%) !important;
+    opacity: 0;
+    transition: transform 1s ease, opacity 1s ease;
+}
+
+/* VR Man initial position (offscreen right) */
+
+.vrManWrapper {
+    position: fixed;
+    bottom: 10%;
+    right: -40%;
+    /* start hidden offscreen */
+    z-index: 6;
+    transition: right 1s ease;
+    mix-blend-mode: screen;
+    isolation: isolate;
+}
+
+.vrMan {
+    max-width: 50vw;
+    height: 70vh;
+    width: auto;
+    mix-blend-mode: overlay;
+    /* or lighten */
+    /* pointer-events: none; */
+    filter: brightness(1);
+}
+
+/* When entering */
+
+.enterVrMan {
+    right: 10%;
+    /* slides into screen */
+}
+
+.caContainer {
+    position: fixed;
+    /* <-- keep it on screen */
+    bottom: 30%;
+    left: 7rem;
+    max-width: 600px;
+    color: white;
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 1s ease, transform 1s ease;
+    z-index: 50;
+    /* higher than projectors/board */
+}
+
+.showCA {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.aboutCAtitle {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #a86dff;
+    font-family: "Kensmark-03-Bold", sans-serif;
+}
+
+.aboutCA {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    /* space between lines */
+}
+
+.aboutCA span {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+/* Apply animation only when container is visible */
+
+.showCA .aboutCA span {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.showCA .aboutCA span:nth-child(1) {
+    animation-delay: 0.5s;
+}
+
+.showCA .aboutCA span:nth-child(2) {
+    animation-delay: 1.2s;
+}
+
+.showCA .aboutCA span:nth-child(3) {
+    animation-delay: 1.9s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.caButton {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #111;
+    text-decoration: none;
+    border: 2px solid #c0c0c0;
+    /* border-radius: 8px; */
+    background: linear-gradient(135deg, #d9d9d9, #bfbfbf);
+    box-shadow: 0 0 10px rgba(192, 192, 192, 0.6);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    font-family: "Kensmark-03-Bold", sans-serif;
+    cursor: pointer;
+    animation: glitchBtn 2s infinite;
+    transition: transform 0.2s ease;
+}
+
+/* Glitch pseudo-elements */
+
+.caButton::before,
+.caButton::after {
+    content: "JOIN CA PROGRAM";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    line-height: 2.6rem;
+    border-radius: 8px;
+    opacity: 0.8;
+    z-index: -1;
+}
+
+.caButton::before {
+    color: #0ff;
+    transform: translate(2px, -2px);
+    clip: rect(0, 0, 0, 0);
+    animation: glitchClip 2s infinite linear alternate-reverse;
+}
+
+.caButton::after {
+    color: #f0f;
+    transform: translate(-2px, 2px);
+    clip: rect(0, 0, 0, 0);
+    animation: glitchClip 2s infinite linear alternate;
+}
+
+/* Main subtle glitch flicker */
+
+@keyframes glitchBtn {
+    0% {
+        text-shadow: 0 0 2px #c0c0c0;
+    }
+    20% {
+        text-shadow: 1px 0 #0ff, -1px 0 #f0f;
+    }
+    40% {
+        text-shadow: -1px 0 #0ff, 1px 0 #f0f;
+    }
+    60% {
+        text-shadow: 2px 2px #0ff, -2px -2px #f0f;
+    }
+    80% {
+        text-shadow: -2px -2px #0ff, 2px 2px #f0f;
+    }
+    100% {
+        text-shadow: 0 0 2px #c0c0c0;
+    }
+}
+
+/* Clip glitch effect for ::before and ::after */
+
+@keyframes glitchClip {
+    0% {
+        clip: rect(0, 9999px, 0, 0);
+    }
+    10% {
+        clip: rect(0, 9999px, 10px, 0);
+    }
+    30% {
+        clip: rect(10px, 9999px, 20px, 0);
+    }
+    50% {
+        clip: rect(5px, 9999px, 15px, 0);
+    }
+    70% {
+        clip: rect(15px, 9999px, 25px, 0);
+    }
+    90% {
+        clip: rect(0, 9999px, 5px, 0);
+    }
+    100% {
+        clip: rect(0, 9999px, 0, 0);
+    }
+}
+
+/* Button animation */
+
+.showCA .caButton {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUpBtn 0.8s ease forwards;
+    animation-delay: 2.6s;
+    /* after the last text span (1.9s + 0.7s animation) */
+}
+
+@keyframes fadeInUpBtn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.newsletter {
+    position: fixed;
+    top: 15%;
+    right: 15%;
+    width: 70vw;
+    height: 70vh;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(100%);
+    opacity: 0;
+    transition: transform 1s ease, opacity 1s ease;
+}
+
+.enterNewsletter {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* Exit for VR Man */
+
+.exitLeftVR {
+    transform: translateX(-150%) !important;
+    opacity: 0;
+    transition: transform 1s ease, opacity 1s ease;
+}
+
+/* Exit for CA */
+
+.exitLeftCA {
+    transform: translateX(-100%) !important;
+    opacity: 0;
+    transition: transform 1s ease, opacity 1s ease;
+}
+
+/* Optional: smooth transform */
+
+.newsletter {
+    transform: translateX(100%);
+    transition: transform 1s ease, right 1s ease, opacity 1s ease;
+}
+
+/* VR Man initial position (offscreen right) */
+
+.vrManWrapper {
+    position: fixed;
+    bottom: 10%;
+    right: -40%;
+    z-index: 6;
+    transition: right 1s ease, transform 1s ease, opacity 1s ease;
+    mix-blend-mode: screen;
+    isolation: isolate;
+}
+
+.vrMan {
+    max-width: 50vw;
+    height: 70vh;
+    width: auto;
+    mix-blend-mode: overlay;
+    filter: brightness(1);
+}
+
+/* VR Man entering */
+
+.enterVrMan {
+    right: 10%;
+}
+
+/* Exit for VR Man */
+
+.exitLeftVR {
+    transform: translateX(-150%) !important;
+    opacity: 0;
+}
+
+/* CA Container */
+
+.caContainer {
+    position: fixed;
+    bottom: 15%;
+    left: 7rem;
+    max-width: 600px;
+    color: white;
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 1s ease, transform 1s ease;
+    z-index: 50;
+}
+
+.showCA {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.exitLeftCA {
+    transform: translateX(-150%) !important;
+    opacity: 0;
+}
+
+.devam {
+    background-color: #18192e;
+    width: 70%;
+    margin: 20px 0;
+    padding: 20px;
+    clip-path: polygon( 0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 30px) 100%, 0 100%);
+    /* Ensure scaling happens from the left edge */
+    transform-origin: top left;
+}
+
+@media (max-width: 700px) {
+    .devam {
+        transform: scale(0.6);
+        width: 100%;
+    }
+}
+
+.upper {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.nexusDevam {
+    width: 70px;
+    height: 70px;
+}
+
+.nexusInfo {
+    margin-left: 10px;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.nexusTitle {
+    margin: 0;
+    padding: 0;
+    font-size: 25px;
+}
+
+.nexusOiii {
+    margin: 0;
+}
+
+.lineBreak {
+    margin: 15px 0;
+    border: 0.01px solid whitesmoke;
+}
+
+.nexusExplore {
+    display: flex;
+    justify-content: end;
+    margin-right: 40px;
+}
+
+.nexusBtn {
+    background-color: rgb(0, 128, 255);
+    border: none;
+    padding: 5px 15px;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Newsletter sliding from right */
+
+.newsletter {
+    position: fixed;
+    top: 15%;
+    left: 50%;
+    transform: translate(150%, 0);
+    width: 70vw;
+    height: 70vh;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    z-index: 60;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    opacity: 0;
+    transition: transform 1s ease, opacity 1s ease;
+    padding: 10px;
+}
+
+.enterNewsletter {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+.leftCol,
+.centerCol,
+.rightCol {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.leftCol {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100%;
+}
+
+/* Full-width cards (workshop, competitions) */
+
+.card.tall {
+    flex: 0 0 30%;
+    position: relative;
+    overflow: hidden;
+}
+
+.sponsor,
+.aboutTF {
+    font-size: 1.5rem;
+    font-family: "Kensmark-03-Bold", sans-serif;
+}
+
+/* Row for side-by-side layout */
+
+.row {
+    display: flex;
+    gap: 4%;
+    flex: 0 0 40%;
+    /* remaining space */
+}
+
+/* Half-width cards (exhibition, lectures) */
+
+.card.half {
+    flex: 0 0 48%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Make images cover container */
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: inherit;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .cardTitle {
+    scale: 1.05;
+}
+
+/* Title overlay */
+
+.cardTitle {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.logoBox,
+.sponsorBox {
+    width: 100%;
+}
+
+.logoBox img {
+    width: 100%;
+}
+
+.sponsorBox img {
+    width: 100%;
+}
+
+.rightCol {
+    height: 90%;
+}
+
+.nexusBox {
+    height: 100%;
+    width: 100%;
+    background-color: #ffffff00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 700px) {
+    .newsletter {
+        position: fixed;
+        top: 10%;
+        left: 50%;
+        transform: translate(150%, 0);
+        width: 95vw;
+        height: 80vh;
+        background: rgba(255, 255, 255, 0.05);
+        color: white;
+        z-index: 60;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        opacity: 0;
+        transition: transform 1s ease, opacity 1s ease;
+        padding: 10px;
+    }
+    .enterNewsletter {
+        transform: translate(-50%, 0);
+        opacity: 1;
+    }
+    .leftCol,
+    .centerCol,
+    .rightCol {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+    .leftCol {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        height: 40%;
+    }
+    /* Full-width cards (workshop, competitions) */
+    .card.tall {
+        flex: 0 0 30%;
+        position: relative;
+        overflow: hidden;
+    }
+    /* Row for side-by-side layout */
+    .row {
+        display: flex;
+        gap: 4%;
+        flex: 0 0 40%;
+        /* remaining space */
+    }
+    /* Half-width cards (exhibition, lectures) */
+    .card.half {
+        flex: 0 0 48%;
+        position: relative;
+        overflow: hidden;
+    }
+    /* Make images cover container */
+    .card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        border-radius: inherit;
+        transition: transform 0.3s ease;
+    }
+    .card:hover .cardTitle {
+        scale: 1.05;
+    }
+    /* Title overlay */
+    .cardTitle {
+        position: absolute;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: white;
+        font-weight: bold;
+        font-size: 1rem;
+    }
+    .centerCol {
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .logoBox {
+        width: 50%;
+    }
+    .logoBox img {
+        width: 100%;
+    }
+    .aboutTFBox {
+        margin: 0;
+        font-size: 12px;
+    }
+    .sponsorBox {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-right: 10px;
+    }
+    .sponsorBox img {
+        width: 100%;
+    }
+    .sponsorBox .sponsor {
+        width: 50%;
+        margin: 10px;
+    }
+    .aboutTF {
+        font-size: 20px;
+        margin: 0;
+    }
+    .rightCol {
+        height: 90%;
+    }
+    .nexusBox {
+        height: 100%;
+        width: 100%;
+        background-color: #ffffff00;
+    }
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.popCard {
+    opacity: 0;
+    animation: popIn 0.6s ease forwards;
+}
+
+/* Staggered delays */
+
+.popCard:nth-child(1) {
+    animation-delay: 0.3s;
+}
+
+.popCard:nth-child(2) {
+    animation-delay: 0.6s;
+}
+
+.popCard:nth-child(3) {
+    animation-delay: 0.9s;
+}
+
+.popCard:nth-child(4) {
+    animation-delay: 1.2s;
+}
+
+.nexusBox {
+    opacity: 0;
+    animation: popIn 0.6s ease forwards;
+    animation-delay: 1.5s;
+    /* comes last */
+}
+
+/* Home responsiveness------------------------------------------------------ */
+
+@media (max-width: 1000px) {
+    .vrManWrapper {
+        bottom: -5%;
+        right: -60%;
+        /* start hidden offscreen */
+    }
+    .vrMan {
+        max-width: 50vw;
+        height: auto;
+        width: 350px;
+    }
+    .enterVrMan {
+        right: 5%;
+        /* slides into screen */
+    }
+}
+
+@media (max-width: 700px) {
+    .board {
+        width: 400px;
+    }
+    .videoHeading {
+        font-size: 2rem;
+    }
+    .vrManWrapper {
+        bottom: 5%;
+    }
+    .caContainer {
+        top: 20%;
+        left: 0rem;
+        margin: 1.5rem;
+    }
+    .aboutCAtitle {
+        font-size: 2rem;
+    }
+    .aboutCA {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        /* space between lines */
+    }
+    .aboutCA span {
+        font-size: 12px;
+    }
+    .caButton {
+        display: inline-block;
+        padding: 0.3rem 1rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .board {
+        width: 300px;
+    }
+    .videoHeading {
+        font-size: 1.5rem;
+    }
+    .vrMan {
+        height: auto;
+        width: 350px;
+    }
+}
+
+/* notif----------------------------------------- */
+
+/* Positioning for glitchy texts */
+
+.glitchTexts {
+    position: absolute;
+    top: 93vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-evenly;
+    pointer-events: auto;
+    /* allow links to receive clicks */
+    z-index: 10000000;
+    /* font-family: "Orbitron", sans-serif; */
+}
+
+/* Main glitch effect */
+
+.glitch {
+    position: relative;
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-shadow: 0 0 8px #00eaff, 0 0 12px #ff00d4;
+    animation: flicker 2.5s infinite;
+    pointer-events: auto;
+    /* ensure the element itself accepts pointer events */
+}
+
+/* Make anchors inside glitch clickable and remove underline */
+
+.glitch a,
+.glitch a:link,
+.glitch a:visited,
+.glitch a:hover,
+.glitch a:active {
+    text-decoration: none;
+    color: inherit;
+    /* keep the glitch text color */
+    pointer-events: auto;
+    display: inline-block;
+    /* ensure clickable area covers text */
+}
+
+/* @keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: 0.7; }
+} */
+
+/* Horizontal glitches */
+
+/* @keyframes glitchShift1 {
+  0% { transform: translate(0, 0); clip-path: inset(0 0 0 0); }
+  20% { transform: translate(-2px, -2px); clip-path: inset(10% 0 80% 0); }
+  40% { transform: translate(2px, 2px); clip-path: inset(20% 0 60% 0); }
+  60% { transform: translate(-1px, 1px); clip-path: inset(30% 0 40% 0); }
+  80% { transform: translate(1px, -1px); clip-path: inset(10% 0 70% 0); }
+  100% { transform: translate(0, 0); clip-path: inset(0 0 0 0); }
+}
+
+@keyframes glitchShift2 {
+  0% { transform: translate(0, 0); clip-path: inset(0 0 0 0); }
+  25% { transform: translate(2px, 1px); clip-path: inset(70% 0 10% 0); }
+  50% { transform: translate(-2px, -1px); clip-path: inset(40% 0 30% 0); }
+  75% { transform: translate(1px, -2px); clip-path: inset(50% 0 20% 0); }
+  100% { transform: translate(0, 0); clip-path: inset(0 0 0 0); }
+} */
+
+/* Responsive for phones */
+
+@media (max-width: 768px) {
+    .glitchTexts {
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        top: 13vh;
+    }
+    .glitch {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+}
+
+/* scroll down---------------------------------------------------- */
+
+.scrollDown {
+    position: fixed;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 11;
+}
+
+.scrollDown span {
+    display: block;
+    width: 20px;
+    height: 20px;
+    border-bottom: 3px solid #fff;
+    border-right: 3px solid #fff;
+    transform: rotate(45deg);
+    animation: arrowBounce 1.5s infinite;
+    opacity: 0.7;
+}
+
+.scrollDown span:nth-child(2) {
+    animation-delay: 0.2s;
+    opacity: 0.5;
+}
+
+.scrollDown p {
+    margin-top: 1rem;
+    font-size: 16px;
+    color: #fff;
+    opacity: 0.8;
+}
+
+@keyframes arrowBounce {
+    0% {
+        transform: rotate(45deg) translate(0, 0);
+        opacity: 0;
+    }
+    40% {
+        opacity: 1;
+    }
+    60% {
+        transform: rotate(45deg) translate(5px, 5px);
+        opacity: 0.8;
+    }
+    100% {
+        transform: rotate(45deg) translate(10px, 10px);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .scrollDown {
+        bottom: 5%;
+        left: 10%;
+        text-align: center;
+        scale: 0.8;
+    }
+}
+
+.scheduleBtn {
+    /* margin-top: 16px; */
+    display: inline-block;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    padding: 10px;
+    background: #ff3b3b;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 8px;
+    text-decoration: none;
+    animation: blink 1.2s infinite;
+    box-shadow: 0 0 14px rgba(255, 59, 59, 0.6);
+    position: absolute;
+    top: 40%;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.45;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 700px) {
+    .scrollDown p {
+        opacity: 0;
+    }
+    .scheduleBtn {
+        font-size: 14px;
+        top: 45%;
+    }
+}
+
+.work {
+    color: tomato;
+    width: 60%;
+    margin: 20px 0;
+    padding: 20px;
+    clip-path: polygon( 0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 30px) 100%, 0 100%);
+    /* Ensure scaling happens from the left edge */
+    transform-origin: top left;
+    position: absolute;
+    top: 10%;
+    left: 85%;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+@media (max-width: 500px) {
+    .work {
+        top: 5%;
+        left: 45%;
+    }
+}
+
+.passSelection {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px 0;
+    width: 100%;
+    max-width: 500px;
+}
+
+.passBtn1,
+.passBtn2 {
+    padding: 15px 25px;
+    border: 2px solid;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.passBtn1 {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    border-color: #3b82f6;
+    color: white;
+}
+
+.passBtn1:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+}
+
+.passBtn2 {
+    background: linear-gradient(135deg, #15803d 0%, #22c55e 100%);
+    border-color: #22c55e;
+    color: white;
+}
+
+.passBtn2:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(34, 197, 94, 0.4);
+}
+
+@media (max-width: 700px) {
+    .passSelection {
+        top: 10%;
+    }
+    .passBtn1,
+    .passBtn2 {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+}

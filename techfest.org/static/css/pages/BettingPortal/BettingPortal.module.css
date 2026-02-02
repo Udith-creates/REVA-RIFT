@@ -1,0 +1,283 @@
+.pageContainer {
+    min-height: 100vh;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    padding: 2rem 1rem;
+}
+
+.loading {
+    color: var(--text-main);
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 1.2rem;
+}
+
+.headerStats {
+    max-width: 56rem;
+    margin: 4rem 0 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #450a0a, #000000);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid #991b1b;
+    box-shadow: 0 10px 15px -3px rgba(127, 29, 29, 0.5);
+}
+
+.title h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 0.05em;
+    margin: 0;
+}
+
+.subTitle {
+    color: #fca5a5;
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+.pointsLabel {
+    font-size: 0.75rem;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin: 0;
+}
+
+.pointsValue {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: white;
+    margin: 0;
+}
+
+.ptsText {
+    font-size: 1.125rem;
+    color: #ef4444;
+}
+
+.matchesGrid {
+    max-width: 56rem;
+    margin: 0 auto;
+    display: grid;
+    gap: 2rem;
+}
+
+.matchCard {
+    background-color: var(--bg-card);
+    border-radius: 0.75rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.riskBadge {
+    position: absolute;
+    top: 42%;
+    left: 20%;
+    transform: translateX(-50%);
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #7f1d1d;
+    border-left: 1px solid #7f1d1d;
+    border-right: 1px solid #7f1d1d;
+    padding: 0.25rem 1rem;
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+    z-index: 10;
+}
+
+.slipContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.riskText {
+    font-size: 0.75rem;
+    color: #f87171;
+    font-weight: 700;
+}
+
+.matchBody {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+    .matchBody {
+        flex-direction: row;
+        align-items: stretch;
+    }
+}
+
+.vsDivider {
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    flex-shrink: 0;
+    position: relative;
+}
+
+@media (min-width: 768px) {
+    .vsDivider {
+        width: 6rem;
+    }
+}
+
+.vsText {
+    font-size: 1.875rem;
+    font-weight: 900;
+    color: #525252;
+    font-style: italic;
+}
+
+.closedBadge {
+    margin-top: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    background-color: var(--accent-red);
+    color: white;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 0.25rem;
+}
+
+.sectionClass {
+    display: flex;
+    justify-content: space-between;
+    border: 2ox solid #ffffff;
+}
+
+.teamSection {
+    flex: 1;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.teamSection:hover:not(.isDisabled) {
+    background-color: var(--bg-hover);
+}
+
+.selected {
+    background: linear-gradient(to bottom, rgba(127, 29, 29, 0.2), var(--bg-card));
+    border-color: #ef4444;
+    box-shadow: inset 0 0 20px rgba(220, 38, 38, 0.2);
+}
+
+.dimmed {
+    opacity: 0.4;
+    filter: grayscale(100%);
+}
+
+.teamImageWrapper {
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+    border: 4px solid var(--border-color);
+    overflow: hidden;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.teamImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.teamName {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+    margin: 0.25rem;
+    text-align: center;
+}
+
+.categoryTag {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    background-color: #ffffff;
+    padding: 0.125rem 0.5rem;
+    border-radius: 0.25rem;
+    margin: 0.25rem 0;
+}
+
+.betButton {
+    margin-top: auto;
+    padding: 0.5rem 2rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: none;
+    background-color: white;
+    color: black;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.betButton:hover:not(:disabled) {
+    background-color: var(--accent-red);
+    color: white;
+    transform: scale(1.05);
+}
+
+.betButton:disabled {
+    background-color: var(--bg-hover);
+    color: #737373;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.betPlacedBadge {
+    margin-top: auto;
+    padding: 0.5rem 1.5rem;
+    background-color: var(--accent-red);
+    color: white;
+    font-weight: 700;
+    border-radius: 9999px;
+    box-shadow: 0 0 15px var(--accent-red-glow);
+    font-size: 0.875rem;
+}
+
+.winnerCard {
+    border-color: #22c55e;
+    background: linear-gradient(to bottom, rgba(34, 197, 94, 0.1), var(--bg-card));
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.3);
+}
+
+.loserCard {
+    opacity: 0.4;
+    filter: grayscale(100%);
+    border-color: var(--border-color);
+}
+
+.winnerBadge {
+    margin-top: 0.25rem;
+    padding: 0.5rem 1.5rem;
+    background-color: #22c55e;
+    color: black;
+    font-weight: 800;
+    border-radius: 9999px;
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+}
+
+.resultText {
+    margin-top: 0.25rem;
+    font-weight: 700;
+    color: #a3a3a3;
+    font-size: 0.875rem;
+}

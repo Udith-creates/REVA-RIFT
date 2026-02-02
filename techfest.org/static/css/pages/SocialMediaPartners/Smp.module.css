@@ -1,0 +1,91 @@
+.bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    background-image: url('./assets/smpBg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* scale to cover screen */
+    background-position: center;
+    /* center the image */
+}
+
+.bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('./assets/smpBg.jpg');
+    background-size: cover;
+    /* fills screen */
+    background-position: center;
+    /* centered */
+    background-repeat: no-repeat;
+    filter: blur(2px);
+    /* adjust blur strength */
+    transform: scale(1.1);
+    /* avoids edge gaps after blur */
+}
+
+.background-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.title {
+    font-family: "Kensmark-03-Bold", sans-serif;
+    position: relative;
+    z-index: 1;
+    color: rgb(17, 205, 238);
+    font-size: 4rem;
+    text-align: center;
+    margin-top: 30vh;
+}
+
+.cardContainer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6rem;
+    padding: 2rem;
+    z-index: 2;
+    margin-top: 15vh;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 1rem;
+    padding: 1rem;
+    width: 150px;
+    text-align: center;
+    transition: transform 0.3s, border 0.3s;
+    z-index: 2;
+    border: 3px solid transparent;
+}
+
+.card:hover {
+    /* transform: rotateY(180deg); */
+    transform: scale(1.05);
+    border: 3px solid aqua;
+    box-shadow: 0 0 15px aqua, 0 0 30px aqua;
+}
+
+.image {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.name {
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: white;
+}

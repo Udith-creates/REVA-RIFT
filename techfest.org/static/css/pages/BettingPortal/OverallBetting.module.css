@@ -1,0 +1,171 @@
+.wrapper {
+    background-color: #0d0000;
+    min-height: 100vh;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background: linear-gradient(to bottom, #250000, #0d0000);
+    border-bottom: 1px solid #4a0000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #ff0000;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.userProfile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.userName {
+    font-weight: 600;
+    text-align: right;
+    margin: 0;
+}
+
+.userPoints {
+    color: #f31313;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #ff0000;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+}
+
+.titleSection {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.mainTitle {
+    font-size: 3rem;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 900;
+    background: linear-gradient(to right, #ffffff, #ff0000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subTitle {
+    color: #888;
+    margin-top: 0.5rem;
+}
+
+.tabContainer {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.tab {
+    background: #1a0000;
+    border: 1px solid #4a0000;
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.activeTab {
+    background: #ff0000;
+    border-color: #ff0000;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: #1a0000;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #330000;
+    transition: border-color 0.3s;
+    border-color: #ff0000;
+}
+
+.imageBox {
+    position: relative;
+    height: 200px;
+}
+
+.imageBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.votedBadge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff0000;
+    font-size: 0.7rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.cardBody {
+    padding: 1.5rem;
+}
+
+.teamName {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.25rem;
+}
+
+.description {
+    font-size: 0.9rem;
+    color: #aaa;
+    height: 3rem;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.voteBtn {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 8px;
+    background: #4a0000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #222;
+}
